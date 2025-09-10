@@ -1,3 +1,0 @@
-${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudRTC/RongCallLib/RongCallLib.framework
-${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudRTC/RongRTCLib/RongRTCLib.framework
-${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudRTC/RongRTCPlayer/RongRTCPlayer.framework

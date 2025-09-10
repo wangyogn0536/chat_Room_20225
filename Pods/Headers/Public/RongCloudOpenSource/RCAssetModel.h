@@ -1,1 +1,0 @@
-../../../RongCloudOpenSource/IMKit/Sections/Conversation/InputBar/Photo/Model/RCAssetModel.h
