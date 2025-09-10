@@ -1,6 +1,3 @@
-framework module RongRTCPlayer {
-  umbrella header "RongRTCPlayer.h"
-
-  export *
-  module * { export * }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:a515a834efc064bfb5e472688f05b0f2048ec0e100709f9018028eff6efc8fbc
+size 107

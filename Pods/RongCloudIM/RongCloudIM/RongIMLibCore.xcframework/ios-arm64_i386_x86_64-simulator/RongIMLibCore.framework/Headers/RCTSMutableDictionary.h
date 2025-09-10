@@ -1,13 +1,3 @@
-//
-//  RCTSMutableDictionary.h
-//  RongIMKit
-//
-//  Created by 岑裕 on 16/5/12.
-//  Copyright © 2016年 RongCloud. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-
-@interface RCTSMutableDictionary : NSMutableDictionary <NSLocking>
-
-@end
+version https://git-lfs.github.com/spec/v1
+oid sha256:1a20a2f9b8507feed2fe7233572961a1c5d2e91ffea97005760d81a864dfd3fa
+size 251

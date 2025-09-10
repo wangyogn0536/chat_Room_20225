@@ -1,30 +1,3 @@
-//
-//  RCConversationIdentifier.h
-//  RongIMLib
-//
-//  Created by 张改红 on 2021/1/27.
-//  Copyright © 2021 RongCloud. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-#import "RCStatusDefine.h"
-
-NS_ASSUME_NONNULL_BEGIN
-
-/// 会话标识
-@interface RCConversationIdentifier : NSObject
-/// 会话类型
-@property (nonatomic, assign) RCConversationType type;
-/// 会话 ID
-@property (nonatomic, copy) NSString *targetId;
-
-/// 初始化方法
-///
-/// - Parameter type: 会话类型
-/// - Parameter targetId: 会话 id
-- (instancetype)initWithConversationIdentifier:(RCConversationType)type
-                                      targetId:(NSString *)targetId;
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:ee72a4ee543b2262e9a9cfe2c8467a0a18203e5a69047ef6419e44cd082d6a38
+size 699

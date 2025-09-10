@@ -1,6 +1,3 @@
-framework module RongIMLibCore {
-  umbrella header "RongIMLibCore.h"
-
-  export *
-  module * { export * }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:4a64faac8a38ea3acbe6856ed2fd32f101fcddca876e05ba5682a2a2c450f114
+size 107

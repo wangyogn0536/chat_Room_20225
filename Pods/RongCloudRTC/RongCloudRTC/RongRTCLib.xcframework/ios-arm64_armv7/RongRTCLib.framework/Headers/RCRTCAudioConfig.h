@@ -1,22 +1,3 @@
-//
-//  RCRTCAudioConfig.h
-//  RongRTCLib
-//
-//  Created by RongCloud on 2020/2/13.
-//  Copyright © 2020 RongCloud. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-
-NS_ASSUME_NONNULL_BEGIN
-
-@interface RCRTCAudioConfig : NSObject
-
-/*!
- 本地音频码率
- */
-@property (nonatomic, assign) NSUInteger bitrate;
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:2ee397347a1f0e40f1454279bd121dcd033bd7bd906c8d910e7f69073ec6edbb
+size 348

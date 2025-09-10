@@ -1,29 +1,3 @@
-//
-//  RCGroupReadReceiptInfoV2.h
-//  RongIMLibCore
-//
-//  Created by 张改红 on 2021/3/9.
-//  Copyright © 2021 RongCloud. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-
-NS_ASSUME_NONNULL_BEGIN
-
-@class RCGroupMessageReaderV2;
-@interface RCGroupReadReceiptInfoV2 : NSObject
-/// 是否已经发送回执
-@property (nonatomic, assign) BOOL hasRespond;
-
-/// 发送回执的用户 ID 列表
-@property (nonatomic, strong, nullable) NSArray <RCGroupMessageReaderV2 *> *readerList;
-
-/// 已读人数
-@property (nonatomic, assign) int readCount;
-
-/// 群内总人数
-@property (nonatomic, assign) int totalCount;
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:833aade1ee17619a4dd737cdfc4d0d613fd06a529707088a05b702f3ad876455
+size 649

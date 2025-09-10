@@ -1,35 +1,3 @@
-//
-//  RCRTCJoinedRoomInfo.h
-//  RongRTCLib
-//
-//  Created by RongCloud on 2021/8/13.
-//  Copyright © 2021 RongCloud. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-
-NS_ASSUME_NONNULL_BEGIN
-
-/*!
- 已经加入房间信息
- */
-@interface RCRTCJoinedRoomInfo : NSObject
-
-/*!
- 设备ID
- */
-@property (nonatomic, strong) NSString *deviceId;
-
-/*!
- 房间号
- */
-@property (nonatomic, strong) NSString *roomId;
-
-/*!
- 房间加入时间 (毫秒)
- */
-@property (nonatomic, assign) long long joinTime;
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:eda6f032e6fe020e1b9cfb4393726f2fb0bddd4ad9b2e6f140e04d71a69a6932
+size 534

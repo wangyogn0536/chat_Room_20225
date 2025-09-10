@@ -1,25 +1,3 @@
-//
-//  ConversationTagInfo.h
-//  RongIMLib
-//
-//  Created by 张改红 on 2021/1/27.
-//  Copyright © 2021 RongCloud. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-#import "RCTagInfo.h"
-
-NS_ASSUME_NONNULL_BEGIN
-
-/// 会话所属的标签信息
-@interface RCConversationTagInfo : NSObject
-
-/// 标签 ID
-@property (nonatomic, strong) RCTagInfo *tagInfo;
-
-/// 会话是否置顶
-@property (nonatomic, assign) BOOL isTop;
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:0656540f593033bb2b2adc74ce8c3f58a760e7543d343c90ad89007c081a9ca1
+size 461

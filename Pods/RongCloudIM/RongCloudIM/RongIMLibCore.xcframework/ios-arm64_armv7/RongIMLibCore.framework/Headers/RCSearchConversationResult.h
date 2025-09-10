@@ -1,23 +1,3 @@
-//
-//  RCSearchConversationResult.h
-//  RongIMLib
-//
-//  Created by 杜立召 on 16/9/29.
-//  Copyright © 2016年 RongCloud. All rights reserved.
-//
-
-#import "RCConversation.h"
-#import <Foundation/Foundation.h>
-
-NS_ASSUME_NONNULL_BEGIN
-/// 搜索的会话结果
-@interface RCSearchConversationResult : NSObject
-
-/// 匹配的会话对象
-@property (nonatomic, strong) RCConversation *conversation;
-
-/// 会话匹配的消息条数
-@property (nonatomic, assign) int matchCount;
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:cb621188f103bb24e6e9a92242c595e2eccad96cd09ffb3554922ff3fc581911
+size 506

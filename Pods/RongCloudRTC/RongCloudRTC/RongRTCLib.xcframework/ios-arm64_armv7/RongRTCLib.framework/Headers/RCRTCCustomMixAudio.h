@@ -1,24 +1,3 @@
-//
-//  RCRTCCustomMixAudio.h
-//  RongRTCLib
-//
-//  Created by RongCloud on 2020/2/13.
-//  Copyright © 2020 RongCloud. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-
-@class RCRTCStream;
-
-NS_ASSUME_NONNULL_BEGIN
-
-@interface RCRTCCustomMixAudio : NSObject
-
-/*!
- 要进行混音的流，必须为音频流
- */
-@property (nonatomic, strong, nullable) RCRTCStream *audioStream;
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:d950fd0d67e2e11d749c96c394fa12e9f4470249eab17c227019dd4120642539
+size 415

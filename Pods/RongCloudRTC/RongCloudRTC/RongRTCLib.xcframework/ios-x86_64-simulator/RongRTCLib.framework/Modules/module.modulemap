@@ -1,6 +1,3 @@
-framework module RongRTCLib {
-  umbrella header "RongRTCLib.h"
-
-  export *
-  module * { export * }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:cc0e8f7ec5c706ab5b64beffb26eb3d21abd525eb4cd8c9d42852f5fa6d0b553
+size 101

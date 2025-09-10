@@ -1,23 +1,3 @@
-/**
- * Copyright (c) 2014-2015, RongCloud.
- * All rights reserved.
- *
- * All the contents are the copyright of RongCloud Network Technology Co.Ltd.
- * Unless otherwise credited. http://rongcloud.cn
- *
- */
-
-//  RCUnknownMessage.h
-//  Created by xugang on 15/1/24.
-
-#import "RCMessageContent.h"
-
-/// 未知消息的类型名
-#define RCUnknownMessageTypeIdentifier @"RC:UnknownMsg"
-
-/// 未知消息类
-///
-/// 所有未注册的消息类型，在 IMKit 中都会作为此类消息处理和显示。
-@interface RCUnknownMessage : RCMessageContent <NSCoding>
-
-@end
+version https://git-lfs.github.com/spec/v1
+oid sha256:9cc3c20880f23ef81583b7a952565e1f96a49eb74d5af68f4764d98bc0156e71
+size 561

@@ -1,36 +1,3 @@
-//
-//  RCGroupReadReceiptV2Protocol.h
-//  RongIMLibCore
-//
-//  Created by 张改红 on 2021/3/9.
-//  Copyright © 2021 RongCloud. All rights reserved.
-//
-
-#ifndef RCGroupReadReceiptV2Protocol_h
-#define RCGroupReadReceiptV2Protocol_h
-
-NS_ASSUME_NONNULL_BEGIN
-
-@protocol RCGroupReadReceiptV2Delegate <NSObject>
-
-/*!
- 消息已读回执响应（收到阅读回执响应，可以按照 messageUId 更新消息的阅读数）
- - Parameter conversationType: conversationType
- - Parameter targetId: targetId
- - Parameter channelId: 所属会话的业务标识
- - Parameter messageUId: 请求已读回执的消息ID
- - Parameter readCount: 已读用户数
- - Parameter totalCount: 群内总用户数
-  */
-- (void)onMessageReceiptResponse:(RCConversationType)conversationType
-                        targetId:(NSString *)targetId
-                       channelId:(nullable NSString *)channelId
-                      messageUId:(NSString *)messageUId
-                       readCount:(int)readCount
-                      totalCount:(int)totalCount;
-
-@end
-
-NS_ASSUME_NONNULL_END
-
-#endif /* RCGroupReadReceiptV2Protocol_h */
+version https://git-lfs.github.com/spec/v1
+oid sha256:a9c2b2098d87ff081457c573aa640640a06865971d41a1d1e1b577e3a1e9dc23
+size 1113

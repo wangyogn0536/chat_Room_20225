@@ -1,20 +1,3 @@
-//
-//  RCClearConversationOption.h
-//  RongIMLibCore
-//
-//  Created by 孙浩 on 2021/8/23.
-//  Copyright © 2021 RongCloud. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-
-NS_ASSUME_NONNULL_BEGIN
-
-@interface RCClearConversationOption : NSObject
-
-/// 是否清除本地历史消息
-@property (nonatomic, assign) BOOL isDeleteMessage;
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:2ee10beabaaf401f77d20ebf74208a419f653bee54d00aaf36048d34d0b6abbc
+size 375

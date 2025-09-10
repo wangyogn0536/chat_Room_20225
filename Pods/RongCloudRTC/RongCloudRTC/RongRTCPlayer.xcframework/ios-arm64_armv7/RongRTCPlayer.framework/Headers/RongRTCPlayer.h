@@ -1,20 +1,3 @@
-//
-//  RongRTCPlayer.h
-//  RongRTCPlayer
-//
-//  Created by RongCloud on 2021/6/3.
-//
-
-#import <Foundation/Foundation.h>
-
-//! Project version number for RongRTCPlayer.
-FOUNDATION_EXPORT double RongRTCPlayerVersionNumber;
-
-//! Project version string for RongRTCPlayer.
-FOUNDATION_EXPORT const unsigned char RongRTCPlayerVersionString[];
-
-// In this header, you should import all the public headers of your framework
-// using statements like #import <RongRTCPlayer/PublicHeader.h>
-
-#import <RongRTCPlayer/RCRTCMediaPlayerDefine.h>
-#import <RongRTCPlayer/RCRTCMediaPlayer.h>
+version https://git-lfs.github.com/spec/v1
+oid sha256:d32a59f42dc32fae0f767f9360d1bda8d308f316e4f7a0906a821334527fb85e
+size 571

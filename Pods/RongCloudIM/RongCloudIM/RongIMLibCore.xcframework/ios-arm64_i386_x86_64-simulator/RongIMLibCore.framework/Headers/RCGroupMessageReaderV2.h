@@ -1,24 +1,3 @@
-//
-//  RCMessageReadUser.h
-//  RongIMLibCore
-//
-//  Created by 张改红 on 2021/2/22.
-//  Copyright © 2021 RongCloud. All rights reserved.
-//
-
-#import <Foundation/Foundation.h>
-
-NS_ASSUME_NONNULL_BEGIN
-
-/// 已读用户对象
-@interface RCGroupMessageReaderV2 : NSObject
-
-/// 已读用户 id
-@property (nonatomic, copy) NSString *userId;
-
-/// 已读时间
-@property (nonatomic, assign) long long readTime;
-
-@end
-
-NS_ASSUME_NONNULL_END
+version https://git-lfs.github.com/spec/v1
+oid sha256:db373083bd4cd6d0ee744fb64042551b447e65e6d203421313e5dd4635ebd2f0
+size 437
