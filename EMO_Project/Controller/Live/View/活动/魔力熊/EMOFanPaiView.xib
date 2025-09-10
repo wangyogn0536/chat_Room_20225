@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="EMOFanPaiView">
+            <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="jdl-oz-dxU">
+                    <rect key="frame" x="0.0" y="336" width="440" height="620"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="620" id="HXh-S8-ZKB"/>
+                    </constraints>
+                </imageView>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="lH7-tP-MTU">
+                    <rect key="frame" x="0.0" y="336" width="440" height="620"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="620" id="0VX-YD-9nZ"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.25" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="jdl-oz-dxU" secondAttribute="bottom" id="B2v-bV-Yla"/>
+                <constraint firstAttribute="bottom" secondItem="lH7-tP-MTU" secondAttribute="bottom" id="GGd-0u-FA8"/>
+                <constraint firstItem="lH7-tP-MTU" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="Nb3-YB-odz"/>
+                <constraint firstItem="jdl-oz-dxU" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="WF8-eb-3KT"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="lH7-tP-MTU" secondAttribute="trailing" id="fH3-5u-JL7"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="jdl-oz-dxU" secondAttribute="trailing" id="m2P-gJ-ahP"/>
+            </constraints>
+            <connections>
+                <outlet property="game_bg_img" destination="jdl-oz-dxU" id="NtU-s5-qKc"/>
+                <outlet property="game_bg_view" destination="lH7-tP-MTU" id="zOW-B8-uil"/>
+            </connections>
+            <point key="canvasLocation" x="32.727272727272727" y="19.456066945606697"/>
+        </view>
+    </objects>
+</document>

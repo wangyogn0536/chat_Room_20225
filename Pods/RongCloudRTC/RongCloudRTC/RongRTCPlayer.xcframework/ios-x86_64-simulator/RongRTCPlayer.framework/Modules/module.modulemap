@@ -1,0 +1,6 @@
+framework module RongRTCPlayer {
+  umbrella header "RongRTCPlayer.h"
+
+  export *
+  module * { export * }
+}

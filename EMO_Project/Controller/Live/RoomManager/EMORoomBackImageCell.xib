@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="EMORoomBackImageCell">
+            <rect key="frame" x="0.0" y="0.0" width="214" height="315"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="214" height="315"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="22T-8E-4Mm">
+                        <rect key="frame" x="0.0" y="0.0" width="214" height="315"/>
+                        <color key="backgroundColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="yy_radius">
+                                <real key="value" value="5"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="EMO_room_img_25" translatesAutoresizingMaskIntoConstraints="NO" id="VF5-j2-6iK">
+                        <rect key="frame" x="0.0" y="0.0" width="214" height="315"/>
+                    </imageView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="SEy-5g-ep8"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="VF5-j2-6iK" secondAttribute="bottom" id="Fn7-h4-yoe"/>
+                <constraint firstAttribute="trailing" secondItem="22T-8E-4Mm" secondAttribute="trailing" id="MOC-Jz-EgS"/>
+                <constraint firstItem="VF5-j2-6iK" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="Pxh-AQ-x4v"/>
+                <constraint firstItem="22T-8E-4Mm" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="RY6-SW-qXK"/>
+                <constraint firstAttribute="bottom" secondItem="22T-8E-4Mm" secondAttribute="bottom" id="dUc-rz-fsm"/>
+                <constraint firstItem="22T-8E-4Mm" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="eyX-uC-0TY"/>
+                <constraint firstAttribute="trailing" secondItem="VF5-j2-6iK" secondAttribute="trailing" id="hf8-I6-4mO"/>
+                <constraint firstItem="VF5-j2-6iK" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="uOl-2i-JbD"/>
+            </constraints>
+            <size key="customSize" width="214" height="315"/>
+            <connections>
+                <outlet property="chooseImg" destination="VF5-j2-6iK" id="XTk-IU-QYt"/>
+                <outlet property="imgView" destination="22T-8E-4Mm" id="gAC-3O-94f"/>
+            </connections>
+            <point key="canvasLocation" x="-588" y="101"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="EMO_room_img_25" width="128" height="128"/>
+    </resources>
+</document>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="329" id="KGk-i7-Jjw" customClass="EMOOfficialUnionCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="329"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="329"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="12:12" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="L7R-EI-DDf">
+                        <rect key="frame" x="33" y="0.0" width="254" height="44"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="44" id="GJN-Tc-cF0"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                        <color key="textColor" red="0.57254901960000004" green="0.57254901960000004" blue="0.57254901960000004" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="5kp-fZ-Taq">
+                        <rect key="frame" x="33" y="44" width="254" height="285"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="严厉打击刷单诈骗公告" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7t4-Zr-jyk">
+                                <rect key="frame" x="20" y="0.0" width="214" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="ELf-g5-oyz"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="为防止不法分子发布诈骗信息来诱骗平台用户兼职刷单，造成刷单类诈骗，对广大用户造成不良影响和损失，我们郑重声明:严厉打击刷单类诈骗行为、严禁在本平台发布任何有关兼职刷单的信息。" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wNi-7e-bnq">
+                                <rect key="frame" x="20" y="34" width="214" height="31.5"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="13"/>
+                                <color key="textColor" red="0.62745098040000002" green="0.62745098040000002" blue="0.62745098040000002" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ngh-Ev-Cs0">
+                                <rect key="frame" x="5" y="250.5" width="244" height="0.5"/>
+                                <color key="backgroundColor" red="0.96862745098039216" green="0.96862745098039216" blue="0.96862745098039216" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="0.5" id="pJQ-QV-YhO"/>
+                                </constraints>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="注：三个工作日内家族长不处理该用户自动退出公会" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="59p-8r-Z7Z">
+                                <rect key="frame" x="20" y="102" width="214" height="21"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="11"/>
+                                <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="详情" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ncr-TJ-Zu2">
+                                <rect key="frame" x="114.5" y="251" width="25" height="34"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                                <color key="textColor" red="0.42352941179999998" green="0.30980392159999998" blue="0.92941176469999998" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="59p-8r-Z7Z" firstAttribute="leading" secondItem="5kp-fZ-Taq" secondAttribute="leading" constant="20" id="33L-vg-MBV"/>
+                            <constraint firstAttribute="trailing" secondItem="59p-8r-Z7Z" secondAttribute="trailing" constant="20" id="5Fq-YF-YDQ"/>
+                            <constraint firstItem="Ncr-TJ-Zu2" firstAttribute="top" secondItem="ngh-Ev-Cs0" secondAttribute="bottom" id="AKA-5g-m03"/>
+                            <constraint firstItem="7t4-Zr-jyk" firstAttribute="top" secondItem="5kp-fZ-Taq" secondAttribute="top" id="Def-LO-w7d"/>
+                            <constraint firstItem="Ncr-TJ-Zu2" firstAttribute="centerX" secondItem="5kp-fZ-Taq" secondAttribute="centerX" id="Exy-P2-z8E"/>
+                            <constraint firstAttribute="trailing" secondItem="wNi-7e-bnq" secondAttribute="trailing" constant="20" id="HXc-Dg-awd"/>
+                            <constraint firstItem="7t4-Zr-jyk" firstAttribute="leading" secondItem="5kp-fZ-Taq" secondAttribute="leading" constant="20" id="J4T-eo-rmN"/>
+                            <constraint firstAttribute="bottom" secondItem="ngh-Ev-Cs0" secondAttribute="bottom" constant="34" id="OxR-Wn-Npu"/>
+                            <constraint firstItem="ngh-Ev-Cs0" firstAttribute="leading" secondItem="5kp-fZ-Taq" secondAttribute="leading" constant="5" id="P6f-MH-yRm"/>
+                            <constraint firstItem="wNi-7e-bnq" firstAttribute="leading" secondItem="5kp-fZ-Taq" secondAttribute="leading" constant="20" id="UJo-ZP-cFh"/>
+                            <constraint firstItem="59p-8r-Z7Z" firstAttribute="top" secondItem="wNi-7e-bnq" secondAttribute="bottom" constant="5" id="gI8-DK-sq2"/>
+                            <constraint firstAttribute="trailing" secondItem="7t4-Zr-jyk" secondAttribute="trailing" constant="20" id="iSR-fY-n2R"/>
+                            <constraint firstAttribute="trailing" secondItem="ngh-Ev-Cs0" secondAttribute="trailing" constant="5" id="n1S-WS-e4v"/>
+                            <constraint firstItem="ngh-Ev-Cs0" firstAttribute="top" secondItem="59p-8r-Z7Z" secondAttribute="bottom" constant="17" id="njX-UJ-FfO"/>
+                            <constraint firstAttribute="bottom" secondItem="Ncr-TJ-Zu2" secondAttribute="bottom" id="pwW-i7-RKe"/>
+                            <constraint firstItem="wNi-7e-bnq" firstAttribute="top" secondItem="7t4-Zr-jyk" secondAttribute="bottom" id="z3z-5P-geN"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="yy_radius">
+                                <real key="value" value="5"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="5kp-fZ-Taq" firstAttribute="leading" secondItem="L7R-EI-DDf" secondAttribute="leading" id="11X-MB-snN"/>
+                    <constraint firstAttribute="bottom" secondItem="5kp-fZ-Taq" secondAttribute="bottom" id="SN9-z0-nZr"/>
+                    <constraint firstItem="5kp-fZ-Taq" firstAttribute="top" secondItem="L7R-EI-DDf" secondAttribute="bottom" id="cHI-V7-zhP"/>
+                    <constraint firstItem="L7R-EI-DDf" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="33" id="fkI-zR-Oe9"/>
+                    <constraint firstItem="5kp-fZ-Taq" firstAttribute="trailing" secondItem="L7R-EI-DDf" secondAttribute="trailing" id="kdw-kb-EcR"/>
+                    <constraint firstAttribute="trailing" secondItem="L7R-EI-DDf" secondAttribute="trailing" constant="33" id="p1y-45-oAu"/>
+                    <constraint firstItem="L7R-EI-DDf" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="puQ-pB-Col"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="detailLab" destination="wNi-7e-bnq" id="hBA-c0-J9I"/>
+                <outlet property="otherLab" destination="59p-8r-Z7Z" id="91R-pD-v2Y"/>
+                <outlet property="titleLab" destination="7t4-Zr-jyk" id="T4a-FL-GqL"/>
+            </connections>
+            <point key="canvasLocation" x="-359" y="131"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

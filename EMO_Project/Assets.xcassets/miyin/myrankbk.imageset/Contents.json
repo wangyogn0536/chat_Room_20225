@@ -1,0 +1,22 @@
+{
+  "images" : [
+    {
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "f3414406b9cb3a563fe00ac620e7045ff9bd7f8584eb2-1knea3_fw1200webp备份@2x.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "f3414406b9cb3a563fe00ac620e7045ff9bd7f8584eb2-1knea3_fw1200webp备份@3x.png",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

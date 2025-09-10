@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="197" id="KGk-i7-Jjw" customClass="EMOWalletDetailCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="197"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="197"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="发送红包" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VNY-71-TvD">
+                        <rect key="frame" x="20" y="10" width="180" height="14"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="14" id="bv4-lU-gTt"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <color key="textColor" red="0.078431372549019607" green="0.078431372549019607" blue="0.078431372549019607" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ErG-hh-hR1">
+                        <rect key="frame" x="95" y="58" width="225" height="1"/>
+                        <color key="backgroundColor" red="0.94509803921568625" green="0.94509803921568625" blue="0.94509803921568625" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="1" id="gvc-aG-EFJ"/>
+                        </constraints>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="-180金币" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rpl-QD-M1y">
+                        <rect key="frame" x="237.5" y="8.5" width="61.5" height="17"/>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="14"/>
+                        <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="消费" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="AMp-d7-Ca6">
+                        <rect key="frame" x="20" y="38" width="25" height="21"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                        <color key="textColor" red="0.5725490196078431" green="0.5725490196078431" blue="0.5725490196078431" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="2021-8-18 12:12" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YRz-gg-Mi7">
+                        <rect key="frame" x="204" y="38" width="95" height="21"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                        <color key="textColor" red="0.57254901960000004" green="0.57254901960000004" blue="0.57254901960000004" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="AMp-d7-Ca6" secondAttribute="bottom" constant="10" id="57s-r7-SOW"/>
+                    <constraint firstAttribute="trailing" secondItem="Rpl-QD-M1y" secondAttribute="trailing" constant="21" id="ALV-Og-F9F"/>
+                    <constraint firstItem="YRz-gg-Mi7" firstAttribute="centerY" secondItem="AMp-d7-Ca6" secondAttribute="centerY" id="NVJ-Nv-hYU"/>
+                    <constraint firstAttribute="trailing" secondItem="YRz-gg-Mi7" secondAttribute="trailing" constant="21" id="R48-AI-tBF"/>
+                    <constraint firstItem="ErG-hh-hR1" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="58" id="auY-5S-ZHc"/>
+                    <constraint firstItem="AMp-d7-Ca6" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="dOW-oW-N8s"/>
+                    <constraint firstItem="Rpl-QD-M1y" firstAttribute="centerY" secondItem="VNY-71-TvD" secondAttribute="centerY" id="kUK-vy-N2w"/>
+                    <constraint firstAttribute="trailing" secondItem="ErG-hh-hR1" secondAttribute="trailing" id="lqg-6b-49u"/>
+                    <constraint firstItem="VNY-71-TvD" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="mfm-Lz-KW1"/>
+                    <constraint firstItem="VNY-71-TvD" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="qqZ-i6-ltH"/>
+                    <constraint firstItem="ErG-hh-hR1" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="95" id="rrO-L9-361"/>
+                    <constraint firstAttribute="trailing" secondItem="VNY-71-TvD" secondAttribute="trailing" constant="120" id="txn-pH-La6"/>
+                    <constraint firstAttribute="bottom" secondItem="ErG-hh-hR1" secondAttribute="bottom" id="yVt-13-8yP"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="nameLab" destination="VNY-71-TvD" id="P9R-sC-Zcg"/>
+                <outlet property="peiceLab" destination="Rpl-QD-M1y" id="e0i-5X-oms"/>
+                <outlet property="timeLab" destination="YRz-gg-Mi7" id="qtw-UI-hcp"/>
+                <outlet property="typeLab" destination="AMp-d7-Ca6" id="KT9-B4-dm9"/>
+            </connections>
+            <point key="canvasLocation" x="-507.24637681159425" y="67.96875"/>
+        </tableViewCell>
+    </objects>
+</document>

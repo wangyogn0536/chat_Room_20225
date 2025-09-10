@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="EMOChatTransferView">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="rZn-fE-PeV">
+                    <rect key="frame" x="12.5" y="0.0" width="350" height="199"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="oae-wm-D1O">
+                            <rect key="frame" x="111" y="41" width="128" height="128"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="EMO_mess_21"/>
+                            <connections>
+                                <action selector="submitClickAction:" destination="iN0-l3-epB" eventType="touchUpInside" id="gIL-Ga-vJZ"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="账户余额：0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="n7t-rC-0cx">
+                            <rect key="frame" x="35" y="100.5" width="69.5" height="14.5"/>
+                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                            <color key="textColor" red="0.53333333333333333" green="0.52549019607843139" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="请输入转账金币数量" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Lqv-Nh-Ns9">
+                            <rect key="frame" x="35" y="50" width="280" height="46"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="46" id="5CY-xB-4NU"/>
+                            </constraints>
+                            <color key="textColor" red="0.078431372549019607" green="0.078431372549019607" blue="0.078431372549019607" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                            <textInputTraits key="textInputTraits" keyboardType="phonePad"/>
+                        </textField>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="金币转账" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5XP-pJ-jUi">
+                            <rect key="frame" x="15" y="13" width="57.5" height="17"/>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="14"/>
+                            <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="350" id="2RR-CW-iUZ"/>
+                        <constraint firstItem="5XP-pJ-jUi" firstAttribute="top" secondItem="rZn-fE-PeV" secondAttribute="top" constant="13" id="5z6-C4-j6a"/>
+                        <constraint firstAttribute="height" constant="199" id="862-gm-rUS"/>
+                        <constraint firstItem="Lqv-Nh-Ns9" firstAttribute="leading" secondItem="rZn-fE-PeV" secondAttribute="leading" constant="35" id="FN4-3P-9WD"/>
+                        <constraint firstAttribute="bottom" secondItem="n7t-rC-0cx" secondAttribute="bottom" constant="84" id="IxA-ow-snm"/>
+                        <constraint firstItem="5XP-pJ-jUi" firstAttribute="leading" secondItem="rZn-fE-PeV" secondAttribute="leading" constant="15" id="VeT-RM-cgl"/>
+                        <constraint firstItem="n7t-rC-0cx" firstAttribute="leading" secondItem="rZn-fE-PeV" secondAttribute="leading" constant="35" id="W2L-PP-4ah"/>
+                        <constraint firstAttribute="bottom" secondItem="oae-wm-D1O" secondAttribute="bottom" constant="30" id="kab-ZV-bt6"/>
+                        <constraint firstItem="Lqv-Nh-Ns9" firstAttribute="top" secondItem="rZn-fE-PeV" secondAttribute="top" constant="50" id="uI2-Ou-FM8"/>
+                        <constraint firstItem="oae-wm-D1O" firstAttribute="centerX" secondItem="rZn-fE-PeV" secondAttribute="centerX" id="yll-7V-t6x"/>
+                        <constraint firstAttribute="trailing" secondItem="Lqv-Nh-Ns9" secondAttribute="trailing" constant="35" id="zc5-wW-gp9"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="rZn-fE-PeV" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="kFI-zT-hcG"/>
+                <constraint firstItem="rZn-fE-PeV" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="pSd-A1-L1V"/>
+            </constraints>
+            <connections>
+                <outlet property="textTF" destination="Lqv-Nh-Ns9" id="3Wq-Vt-srF"/>
+                <outlet property="valueLab" destination="n7t-rC-0cx" id="AyH-oW-PtB"/>
+            </connections>
+            <point key="canvasLocation" x="-1588" y="123"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="EMO_mess_21" width="128" height="128"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

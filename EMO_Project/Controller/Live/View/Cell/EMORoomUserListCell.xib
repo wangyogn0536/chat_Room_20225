@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="139" id="KGk-i7-Jjw" customClass="EMORoomUserListCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="139"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="139"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="ygp-Lf-eK3">
+                        <rect key="frame" x="23" y="49.5" width="40" height="40"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="40" id="HpV-Dp-b2x"/>
+                            <constraint firstAttribute="height" constant="40" id="Pc2-GU-dVS"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="yy_radius">
+                                <real key="value" value="20"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="昵称五个字..." textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GAW-Uc-cCo">
+                        <rect key="frame" x="73" y="55.5" width="62" height="12"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="12" id="FiV-XI-MLJ"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="10"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Owp-qr-Ro0">
+                        <rect key="frame" x="140" y="53.5" width="16" height="16"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="EMO_boy_img_3" translatesAutoresizingMaskIntoConstraints="NO" id="hnz-cH-Xzl">
+                                <rect key="frame" x="0.0" y="0.0" width="16" height="16"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="16" id="1Lf-Bo-1IO"/>
+                                    <constraint firstAttribute="height" constant="16" id="afu-fJ-fnt"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="16" id="lgv-5k-sdS"/>
+                            <constraint firstItem="hnz-cH-Xzl" firstAttribute="centerY" secondItem="Owp-qr-Ro0" secondAttribute="centerY" id="vpJ-Kw-9SA"/>
+                            <constraint firstItem="hnz-cH-Xzl" firstAttribute="leading" secondItem="Owp-qr-Ro0" secondAttribute="leading" id="yVr-Wu-gZQ"/>
+                            <constraint firstAttribute="trailing" secondItem="hnz-cH-Xzl" secondAttribute="trailing" id="zTg-wQ-e58"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="yy_radius">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ID: 666666" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Jk1-dR-6q1">
+                        <rect key="frame" x="73" y="72.5" width="55.5" height="10"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="10" id="UnU-O6-zfJ"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                        <color key="textColor" red="0.85098039215686272" green="0.85098039215686272" blue="0.85098039215686272" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XUO-lO-d0E">
+                        <rect key="frame" x="169" y="5.5" width="128" height="128"/>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="9"/>
+                        <state key="normal" title="3麦" backgroundImage="EMO_room_img_28">
+                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        </state>
+                    </button>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LdP-gz-XfO">
+                        <rect key="frame" x="134" y="5.5" width="128" height="128"/>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="9"/>
+                        <state key="normal" title="主持" backgroundImage="EMO_room_img_27">
+                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        </state>
+                    </button>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="3Qm-7p-r7f">
+                        <rect key="frame" x="161" y="53.5" width="45" height="16"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="16" id="OeG-BR-5Fg"/>
+                            <constraint firstAttribute="width" constant="45" id="XAe-rD-wZP"/>
+                        </constraints>
+                    </imageView>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="Owp-qr-Ro0" firstAttribute="centerY" secondItem="GAW-Uc-cCo" secondAttribute="centerY" id="3AL-sn-kGy"/>
+                    <constraint firstItem="XUO-lO-d0E" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="5te-6W-dfl"/>
+                    <constraint firstAttribute="trailing" secondItem="XUO-lO-d0E" secondAttribute="trailing" constant="23" id="Bun-QT-Mxi"/>
+                    <constraint firstAttribute="trailing" secondItem="LdP-gz-XfO" secondAttribute="trailing" constant="58" id="COi-w9-upV"/>
+                    <constraint firstItem="ygp-Lf-eK3" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="CsM-Jh-GFF"/>
+                    <constraint firstItem="ygp-Lf-eK3" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="23" id="HGq-57-vgS"/>
+                    <constraint firstItem="Owp-qr-Ro0" firstAttribute="leading" secondItem="GAW-Uc-cCo" secondAttribute="trailing" constant="5" id="NAo-Ka-lGj"/>
+                    <constraint firstItem="Jk1-dR-6q1" firstAttribute="bottom" secondItem="ygp-Lf-eK3" secondAttribute="bottom" constant="-7" id="PJ8-SH-Jb6"/>
+                    <constraint firstItem="GAW-Uc-cCo" firstAttribute="leading" secondItem="ygp-Lf-eK3" secondAttribute="trailing" constant="10" id="V9n-LA-HCT"/>
+                    <constraint firstItem="3Qm-7p-r7f" firstAttribute="leading" secondItem="Owp-qr-Ro0" secondAttribute="trailing" constant="5" id="W4Q-WH-LIU"/>
+                    <constraint firstItem="GAW-Uc-cCo" firstAttribute="top" secondItem="ygp-Lf-eK3" secondAttribute="top" constant="6" id="l0w-eu-4pd"/>
+                    <constraint firstItem="3Qm-7p-r7f" firstAttribute="centerY" secondItem="Owp-qr-Ro0" secondAttribute="centerY" id="m9z-Yg-Uf2"/>
+                    <constraint firstItem="LdP-gz-XfO" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="o0a-7B-0Oj"/>
+                    <constraint firstItem="Jk1-dR-6q1" firstAttribute="leading" secondItem="ygp-Lf-eK3" secondAttribute="trailing" constant="10" id="yl2-rT-l3a"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="ageImg" destination="hnz-cH-Xzl" id="buZ-3E-GfR"/>
+                <outlet property="ageView" destination="Owp-qr-Ro0" id="4Zs-mA-kA0"/>
+                <outlet property="avatarView" destination="ygp-Lf-eK3" id="Qc5-A4-Q79"/>
+                <outlet property="charmView" destination="3Qm-7p-r7f" id="eWF-xa-oOR"/>
+                <outlet property="idLab" destination="Jk1-dR-6q1" id="ciO-Ht-J5r"/>
+                <outlet property="label_1" destination="XUO-lO-d0E" id="PSP-oG-Yiw"/>
+                <outlet property="label_2" destination="LdP-gz-XfO" id="9hu-wN-5kl"/>
+                <outlet property="nameLab" destination="GAW-Uc-cCo" id="OFI-Nk-K4S"/>
+            </connections>
+            <point key="canvasLocation" x="-826.08695652173924" y="166.40625"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="EMO_boy_img_3" width="128" height="128"/>
+        <image name="EMO_room_img_27" width="128" height="128"/>
+        <image name="EMO_room_img_28" width="128" height="128"/>
+    </resources>
+</document>

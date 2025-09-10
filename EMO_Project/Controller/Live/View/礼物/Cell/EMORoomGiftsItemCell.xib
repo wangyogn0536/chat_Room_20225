@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="EMORoomGiftsItemCell">
+            <rect key="frame" x="0.0" y="0.0" width="232" height="237"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="232" height="237"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="aUO-hS-zh7">
+                        <rect key="frame" x="5" y="0.0" width="222" height="237"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="uJl-Us-9Xq">
+                                <rect key="frame" x="78.5" y="8" width="65" height="65"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="65" id="4Md-Yf-TVt"/>
+                                    <constraint firstAttribute="width" constant="65" id="Per-c4-DKU"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="礼物名称" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="N8z-xz-4hZ">
+                                <rect key="frame" x="5" y="79" width="212" height="13.5"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="11"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="18888钻" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ADz-9R-JTX">
+                                <rect key="frame" x="90.5" y="94.5" width="41" height="12"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                <color key="textColor" red="1" green="1" blue="1" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Lgy-h7-f8D">
+                                <rect key="frame" x="189.5" y="5" width="27.5" height="14.5"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="x10" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="d93-Jx-CGj">
+                                        <rect key="frame" x="5" y="0.0" width="22.5" height="14.5"/>
+                                        <fontDescription key="fontDescription" type="system" weight="heavy" pointSize="12"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="d93-Jx-CGj" firstAttribute="top" secondItem="Lgy-h7-f8D" secondAttribute="top" id="023-py-TfS"/>
+                                    <constraint firstAttribute="trailing" secondItem="d93-Jx-CGj" secondAttribute="trailing" id="Ceg-2E-T6G"/>
+                                    <constraint firstAttribute="bottom" secondItem="d93-Jx-CGj" secondAttribute="bottom" id="eEP-Yr-fc8"/>
+                                    <constraint firstItem="d93-Jx-CGj" firstAttribute="leading" secondItem="Lgy-h7-f8D" secondAttribute="leading" constant="5" id="vsn-hs-vh9"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="Lgy-h7-f8D" secondAttribute="trailing" constant="5" id="0Nv-md-tth"/>
+                            <constraint firstItem="ADz-9R-JTX" firstAttribute="top" secondItem="N8z-xz-4hZ" secondAttribute="bottom" constant="2" id="8Uk-0h-pht"/>
+                            <constraint firstAttribute="trailing" secondItem="N8z-xz-4hZ" secondAttribute="trailing" constant="5" id="Fca-QL-kRU"/>
+                            <constraint firstItem="N8z-xz-4hZ" firstAttribute="leading" secondItem="aUO-hS-zh7" secondAttribute="leading" constant="5" id="FeY-Sa-LDV"/>
+                            <constraint firstItem="N8z-xz-4hZ" firstAttribute="top" secondItem="uJl-Us-9Xq" secondAttribute="bottom" constant="6" id="Isq-1U-bFp"/>
+                            <constraint firstItem="ADz-9R-JTX" firstAttribute="centerX" secondItem="aUO-hS-zh7" secondAttribute="centerX" id="O2k-qx-moq"/>
+                            <constraint firstItem="uJl-Us-9Xq" firstAttribute="top" secondItem="aUO-hS-zh7" secondAttribute="top" constant="8" id="hdG-ox-Swr"/>
+                            <constraint firstItem="Lgy-h7-f8D" firstAttribute="top" secondItem="aUO-hS-zh7" secondAttribute="top" constant="5" id="ldd-1L-dJh"/>
+                            <constraint firstItem="uJl-Us-9Xq" firstAttribute="centerX" secondItem="aUO-hS-zh7" secondAttribute="centerX" id="xqL-Go-ZCm"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="color" keyPath="yy_borderColor">
+                                <color key="value" red="0.54117647059999996" green="0.58039215690000001" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="yy_radius">
+                                <real key="value" value="10"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="yy_borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="SEy-5g-ep8"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="aUO-hS-zh7" secondAttribute="bottom" id="1tY-CC-Cv7"/>
+                <constraint firstItem="aUO-hS-zh7" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="Rr4-qk-dUG"/>
+                <constraint firstAttribute="trailing" secondItem="aUO-hS-zh7" secondAttribute="trailing" constant="5" id="W3x-I0-R23"/>
+                <constraint firstItem="aUO-hS-zh7" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="5" id="bP2-RX-RBZ"/>
+            </constraints>
+            <size key="customSize" width="232" height="237"/>
+            <connections>
+                <outlet property="giftView" destination="uJl-Us-9Xq" id="fe5-JF-Ecg"/>
+                <outlet property="nameLab" destination="N8z-xz-4hZ" id="oI1-7L-n2d"/>
+                <outlet property="numLab" destination="d93-Jx-CGj" id="s8z-iG-Ih9"/>
+                <outlet property="numView" destination="Lgy-h7-f8D" id="SMr-4j-fZJ"/>
+                <outlet property="priceLab" destination="ADz-9R-JTX" id="Xeu-Qd-1qt"/>
+                <outlet property="view" destination="aUO-hS-zh7" id="buR-L8-8FD"/>
+            </connections>
+            <point key="canvasLocation" x="-606" y="-21"/>
+        </collectionViewCell>
+    </objects>
+</document>

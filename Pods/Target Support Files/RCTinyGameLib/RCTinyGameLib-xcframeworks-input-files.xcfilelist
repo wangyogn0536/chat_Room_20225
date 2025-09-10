@@ -1,0 +1,3 @@
+${PODS_ROOT}/Target Support Files/RCTinyGameLib/RCTinyGameLib-xcframeworks.sh
+${PODS_ROOT}/RCTinyGameLib/RCTinyGameLib.xcframework
+${PODS_ROOT}/RCTinyGameLib/SudMGPSDK/SudMGP.xcframework

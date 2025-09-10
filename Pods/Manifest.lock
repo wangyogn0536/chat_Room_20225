@@ -1,0 +1,298 @@
+PODS:
+  - AFNetworking (4.0.1):
+    - AFNetworking/NSURLSession (= 4.0.1)
+    - AFNetworking/Reachability (= 4.0.1)
+    - AFNetworking/Security (= 4.0.1)
+    - AFNetworking/Serialization (= 4.0.1)
+    - AFNetworking/UIKit (= 4.0.1)
+  - AFNetworking/NSURLSession (4.0.1):
+    - AFNetworking/Reachability
+    - AFNetworking/Security
+    - AFNetworking/Serialization
+  - AFNetworking/Reachability (4.0.1)
+  - AFNetworking/Security (4.0.1)
+  - AFNetworking/Serialization (4.0.1)
+  - AFNetworking/UIKit (4.0.1):
+    - AFNetworking/NSURLSession
+  - AliyunOSSiOS (2.10.12)
+  - BRPickerView (2.7.6):
+    - BRPickerView/AddressPickerView (= 2.7.6)
+    - BRPickerView/Base (= 2.7.6)
+    - BRPickerView/DatePickerView (= 2.7.6)
+    - BRPickerView/StringPickerView (= 2.7.6)
+  - BRPickerView/AddressPickerView (2.7.6):
+    - BRPickerView/Base
+  - BRPickerView/Base (2.7.6)
+  - BRPickerView/DatePickerView (2.7.6):
+    - BRPickerView/Base
+  - BRPickerView/StringPickerView (2.7.6):
+    - BRPickerView/Base
+  - Bugly (2.5.91)
+  - CRBoxInputView (1.2.2):
+    - Masonry
+  - CYLTabBarController (1.29.2):
+    - CYLTabBarController/Core (= 1.29.2)
+  - CYLTabBarController/Core (1.29.2)
+  - FDFullscreenPopGesture (1.1)
+  - FLAnimatedImage (1.0.16)
+  - FXHSDK (0.0.9):
+    - FXHSDK/Extensions (= 0.0.9)
+  - FXHSDK/Extensions (0.0.9)
+  - GKPageScrollView (1.8.9):
+    - GKPageScrollView/Objc (= 1.8.9)
+  - GKPageScrollView/Objc (1.8.9)
+  - GKPhotoBrowser (2.3.5):
+    - GKPhotoBrowser/SD (= 2.3.5)
+  - GKPhotoBrowser/Core (2.3.5)
+  - GKPhotoBrowser/SD (2.3.5):
+    - GKPhotoBrowser/Core
+    - SDWebImage (~> 5.0)
+  - IQKeyboardManager (6.5.9)
+  - JhtMarquee (1.0.6)
+  - JXCategoryView (1.5.9)
+  - JXPagingView/Pager (2.1.2)
+  - LNDanmakuMaster (0.0.1):
+    - LNDanmakuMaster/Attributes (= 0.0.1)
+    - LNDanmakuMaster/Clock (= 0.0.1)
+    - LNDanmakuMaster/ContainerView (= 0.0.1)
+    - LNDanmakuMaster/Dispatcher (= 0.0.1)
+    - LNDanmakuMaster/Player (= 0.0.1)
+    - LNDanmakuMaster/Pool (= 0.0.1)
+    - LNDanmakuMaster/Track (= 0.0.1)
+    - LNDanmakuMaster/TrackGroup (= 0.0.1)
+    - LNDanmakuMaster/UIElements (= 0.0.1)
+  - LNDanmakuMaster/Attributes (0.0.1)
+  - LNDanmakuMaster/Clock (0.0.1)
+  - LNDanmakuMaster/ContainerView (0.0.1):
+    - LNDanmakuMaster/Attributes
+    - LNDanmakuMaster/Track
+  - LNDanmakuMaster/Dispatcher (0.0.1):
+    - LNDanmakuMaster/Attributes
+    - LNDanmakuMaster/Clock
+    - LNDanmakuMaster/Track
+  - LNDanmakuMaster/Player (0.0.1):
+    - LNDanmakuMaster/Attributes
+    - LNDanmakuMaster/Clock
+    - LNDanmakuMaster/ContainerView
+    - LNDanmakuMaster/Dispatcher
+    - LNDanmakuMaster/Pool
+    - LNDanmakuMaster/Track
+    - LNDanmakuMaster/TrackGroup
+  - LNDanmakuMaster/Pool (0.0.1)
+  - LNDanmakuMaster/Track (0.0.1):
+    - LNDanmakuMaster/Attributes
+  - LNDanmakuMaster/TrackGroup (0.0.1):
+    - LNDanmakuMaster/Attributes
+    - LNDanmakuMaster/Clock
+    - LNDanmakuMaster/Dispatcher
+    - LNDanmakuMaster/Track
+  - LNDanmakuMaster/UIElements (0.0.1)
+  - LSSafeProtector (2.1.4):
+    - LSSafeProtector/Core (= 2.1.4)
+    - LSSafeProtector/Foundation (= 2.1.4)
+    - LSSafeProtector/MRC (= 2.1.4)
+  - LSSafeProtector/Core (2.1.4)
+  - LSSafeProtector/Foundation (2.1.4):
+    - LSSafeProtector/Core
+  - LSSafeProtector/MRC (2.1.4):
+    - LSSafeProtector/Core
+    - LSSafeProtector/Foundation
+  - Masonry (1.1.0)
+  - MJExtension (3.4.1)
+  - MJRefresh (3.7.5)
+  - mob_sharesdk (4.4.3):
+    - mob_sharesdk/ShareSDK (= 4.4.3)
+    - MOBFoundation (>= 3.2.9)
+  - mob_sharesdk/ShareSDK (4.4.3):
+    - MOBFoundation (>= 3.2.9)
+  - mob_sharesdk/ShareSDKPlatforms/Apple (4.4.3):
+    - mob_sharesdk/ShareSDK
+    - MOBFoundation (>= 3.2.9)
+  - mob_sharesdk/ShareSDKPlatforms/QQ (4.4.3):
+    - mob_sharesdk/ShareSDK
+    - MOBFoundation (>= 3.2.9)
+  - mob_sharesdk/ShareSDKPlatforms/WeChatFull (4.4.3):
+    - mob_sharesdk/ShareSDK
+    - MOBFoundation (>= 3.2.9)
+  - MOBFoundation (3.2.31)
+  - Protobuf (3.19.4)
+  - RCTinyGameLib (1.0.2):
+    - AFNetworking
+  - RCVoiceRoomLib (2.1.2):
+    - RongCloudIM/ChatRoom
+    - RongCloudRTC/RongRTCLib
+  - ReactiveCocoa (2.5):
+    - ReactiveCocoa/UI (= 2.5)
+  - ReactiveCocoa/Core (2.5):
+    - ReactiveCocoa/no-arc
+  - ReactiveCocoa/no-arc (2.5)
+  - ReactiveCocoa/UI (2.5):
+    - ReactiveCocoa/Core
+  - RongCloudIM/ChatRoom (5.6.3):
+    - RongCloudIM/IMLibCore
+  - RongCloudIM/CustomerService (5.6.3):
+    - RongCloudIM/IMLibCore
+  - RongCloudIM/Discussion (5.6.3):
+    - RongCloudIM/IMLibCore
+  - RongCloudIM/IMLib (5.6.3):
+    - RongCloudIM/ChatRoom
+    - RongCloudIM/CustomerService
+    - RongCloudIM/Discussion
+    - RongCloudIM/IMLibCore
+    - RongCloudIM/PublicService
+  - RongCloudIM/IMLibCore (5.6.3)
+  - RongCloudIM/PublicService (5.6.3):
+    - RongCloudIM/IMLibCore
+  - RongCloudOpenSource/IMKit (5.6.3):
+    - RongCloudIM/IMLib (= 5.6.3)
+  - RongCloudRTC/RongCallLib (5.6.3):
+    - RongCloudRTC/RongRTCLib
+  - RongCloudRTC/RongRTCLib (5.6.3):
+    - RongCloudIM/IMLibCore (>= 5.6.0)
+  - RongCloudRTC/RongRTCPlayer (5.6.3):
+    - RongCloudRTC/RongRTCLib
+  - SDAutoLayout (2.2.1)
+  - SDCycleScrollView (1.82):
+    - SDWebImage (>= 5.0.0)
+  - SDWebImage (5.12.3):
+    - SDWebImage/Core (= 5.12.3)
+  - SDWebImage/Core (5.12.3)
+  - SSZipArchive (2.4.3)
+  - SVGAPlayer (2.5.7):
+    - SVGAPlayer/Core (= 2.5.7)
+    - SVGAPlayer/ProtoFiles (= 2.5.7)
+  - SVGAPlayer/Core (2.5.7):
+    - SSZipArchive (>= 1.8.1)
+    - SVGAPlayer/ProtoFiles
+  - SVGAPlayer/ProtoFiles (2.5.7):
+    - Protobuf (~> 3.4)
+  - SVProgressHUD (2.2.5)
+  - TZImagePickerController (3.7.3)
+  - YBPopupMenu (1.1.9)
+  - YYKit (1.0.9):
+    - YYKit/no-arc (= 1.0.9)
+  - YYKit/no-arc (1.0.9)
+
+DEPENDENCIES:
+  - AFNetworking
+  - AliyunOSSiOS
+  - BRPickerView
+  - Bugly (= 2.5.91)
+  - CRBoxInputView
+  - CYLTabBarController
+  - FDFullscreenPopGesture
+  - FLAnimatedImage
+  - FXHSDK
+  - GKPageScrollView
+  - GKPhotoBrowser
+  - IQKeyboardManager
+  - JhtMarquee
+  - JXCategoryView
+  - JXPagingView/Pager
+  - LNDanmakuMaster
+  - LSSafeProtector
+  - MJExtension
+  - MJRefresh
+  - mob_sharesdk
+  - mob_sharesdk/ShareSDKPlatforms/Apple
+  - mob_sharesdk/ShareSDKPlatforms/QQ
+  - mob_sharesdk/ShareSDKPlatforms/WeChatFull
+  - RCTinyGameLib
+  - RCVoiceRoomLib
+  - ReactiveCocoa (~> 2.5)
+  - RongCloudOpenSource/IMKit
+  - RongCloudRTC/RongCallLib
+  - RongCloudRTC/RongRTCPlayer
+  - SDAutoLayout
+  - SDCycleScrollView
+  - SVGAPlayer
+  - SVProgressHUD
+  - TZImagePickerController
+  - YBPopupMenu
+  - YYKit
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - GKPageScrollView
+    - RCTinyGameLib
+    - RCVoiceRoomLib
+    - RongCloudIM
+    - RongCloudOpenSource
+    - RongCloudRTC
+    - SDAutoLayout
+  trunk:
+    - AFNetworking
+    - AliyunOSSiOS
+    - BRPickerView
+    - Bugly
+    - CRBoxInputView
+    - CYLTabBarController
+    - FDFullscreenPopGesture
+    - FLAnimatedImage
+    - FXHSDK
+    - GKPhotoBrowser
+    - IQKeyboardManager
+    - JhtMarquee
+    - JXCategoryView
+    - JXPagingView
+    - LNDanmakuMaster
+    - LSSafeProtector
+    - Masonry
+    - MJExtension
+    - MJRefresh
+    - mob_sharesdk
+    - MOBFoundation
+    - Protobuf
+    - ReactiveCocoa
+    - SDCycleScrollView
+    - SDWebImage
+    - SSZipArchive
+    - SVGAPlayer
+    - SVProgressHUD
+    - TZImagePickerController
+    - YBPopupMenu
+    - YYKit
+
+SPEC CHECKSUMS:
+  AFNetworking: 3bd23d814e976cd148d7d44c3ab78017b744cd58
+  AliyunOSSiOS: b8e5838b52f0e37b0cd2a593c487bb4a73148033
+  BRPickerView: 2a1620caf218e37a3aca9626732719a419928b15
+  Bugly: afe841bba2ea6de6d432a3c125240a5e75949c55
+  CRBoxInputView: 2380c292aabbf786fe923776f111ba3053438fba
+  CYLTabBarController: db44b5901a28693a8a4279e4721b3aafdd36c178
+  FDFullscreenPopGesture: a8a620179e3d9c40e8e00256dcee1c1a27c6d0f0
+  FLAnimatedImage: 8f3e854ebf9680b71f0b6e700939687fc4d82b4b
+  FXHSDK: f8c6e3ce3f0a99cc451b73ac37532f6029afdeb9
+  GKPageScrollView: a66e99140eb5d21cf6a9e7554995944b23ec9bdc
+  GKPhotoBrowser: 7f1bf026a2b34db9c98e84e23fd70ccb77ce177d
+  IQKeyboardManager: 241cc94ccabc9deb8f8bd7d12f00d73288d13ecc
+  JhtMarquee: 38eb0ceb3d515092e77a88b9005e2179c7cd1b2d
+  JXCategoryView: 2ef9ecfd3735158d009ce02d1f29811aa822da65
+  JXPagingView: 90924b364a2ff7e94db534fad1fa50925ff69ee4
+  LNDanmakuMaster: 3c885aca3d760d04602ab60288c266d246b02d54
+  LSSafeProtector: b2e6c263079d365967cc4d19817b38291b5fcbe6
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  MJExtension: 21c5f6f8c4d5d8844b7ae8fbae08fed0b501f961
+  MJRefresh: fdf5e979eb406a0341468932d1dfc8b7f9fce961
+  mob_sharesdk: d7b374c3bdb8f1d4ba4b9c20847e7d0802d05cfa
+  MOBFoundation: 06da5f74514bf8bfadc56b732f15e046e56f9deb
+  Protobuf: 235750e4696ff59fb07d949a9dbbc92b3c0700fe
+  RCTinyGameLib: 34dc6cc854885184301f0fc7dac476f6fecf79f8
+  RCVoiceRoomLib: 8314e151301c28e3757ab8d578a4389aa6b20e7b
+  ReactiveCocoa: e2db045570aa97c695e7aa97c2bcab222ae51f4a
+  RongCloudIM: a9e5364266b31a2b2b7d7647c299ddecbdc5b4b2
+  RongCloudOpenSource: 92dd5226a80be6697683c594cca3c320c29d390d
+  RongCloudRTC: bfeb46e5f0f40fecf918758b49beab4a223d6d65
+  SDAutoLayout: 8bf6b3bbc8b01f775d4defbb4fda2ace805461be
+  SDCycleScrollView: a0d74c3384caa72bdfc81470bdbc8c14b3e1fbcf
+  SDWebImage: 53179a2dba77246efa8a9b85f5c5b21f8f43e38f
+  SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
+  SVGAPlayer: 318b85a78b61292d6ae9dfcd651f3f0d1cdadd86
+  SVProgressHUD: 1428aafac632c1f86f62aa4243ec12008d7a51d6
+  TZImagePickerController: d8c57e56fe6990a961d03134121a091c31015aa5
+  YBPopupMenu: 3a02e89860bb0568ba477aee609bc3f25e5bd339
+  YYKit: 7cda43304a8dc3696c449041e2cb3107b4e236e7
+
+PODFILE CHECKSUM: ca7810d75c0aa098e6537638c98292c00d1ac0f0
+
+COCOAPODS: 1.16.2

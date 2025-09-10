@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="EMOFamilyRoomListCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="75"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="75"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="ypt-IA-Brq">
+                        <rect key="frame" x="15" y="0.0" width="60" height="60"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="60" id="4VV-BK-VsA"/>
+                            <constraint firstAttribute="height" constant="60" id="SWv-oB-1z0"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="yy_radius">
+                                <real key="value" value="8"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="2022_4_1_3" translatesAutoresizingMaskIntoConstraints="NO" id="sXr-z4-i8l">
+                        <rect key="frame" x="85" y="40" width="12" height="12"/>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZCh-g3-MOe">
+                        <rect key="frame" x="102" y="40" width="27" height="12"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="10"/>
+                        <color key="textColor" red="0.62352941179999999" green="0.62352941179999999" blue="0.62352941179999999" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6y3-eA-ePh">
+                        <rect key="frame" x="85" y="10" width="220" height="17"/>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="14"/>
+                        <color key="textColor" red="0.031372549020000001" green="0.070588235289999995" blue="0.31372549020000001" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="6y3-eA-ePh" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="Ibu-ol-RhE"/>
+                    <constraint firstItem="ZCh-g3-MOe" firstAttribute="centerY" secondItem="sXr-z4-i8l" secondAttribute="centerY" id="N61-cy-lG5"/>
+                    <constraint firstAttribute="bottom" secondItem="ypt-IA-Brq" secondAttribute="bottom" constant="15" id="Nf9-an-5TI"/>
+                    <constraint firstItem="ypt-IA-Brq" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="QTn-KQ-4KZ"/>
+                    <constraint firstItem="6y3-eA-ePh" firstAttribute="leading" secondItem="ypt-IA-Brq" secondAttribute="trailing" constant="10" id="aD2-1C-JhU"/>
+                    <constraint firstAttribute="trailing" secondItem="6y3-eA-ePh" secondAttribute="trailing" constant="15" id="jfC-fv-E6Y"/>
+                    <constraint firstItem="sXr-z4-i8l" firstAttribute="leading" secondItem="ypt-IA-Brq" secondAttribute="trailing" constant="10" id="mha-Ab-wMX"/>
+                    <constraint firstItem="ypt-IA-Brq" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="nqq-Om-Q5n"/>
+                    <constraint firstItem="ZCh-g3-MOe" firstAttribute="leading" secondItem="sXr-z4-i8l" secondAttribute="trailing" constant="5" id="pxP-QJ-zoD"/>
+                    <constraint firstItem="sXr-z4-i8l" firstAttribute="bottom" secondItem="ypt-IA-Brq" secondAttribute="bottom" constant="-8" id="xOa-h2-EbN"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="avatarView" destination="ypt-IA-Brq" id="KYi-o6-fj4"/>
+                <outlet property="idLabel" destination="ZCh-g3-MOe" id="Re0-xG-aoF"/>
+                <outlet property="nameLab" destination="6y3-eA-ePh" id="vaO-A2-7By"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="75.334821428571431"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="2022_4_1_3" width="12" height="12"/>
+    </resources>
+</document>

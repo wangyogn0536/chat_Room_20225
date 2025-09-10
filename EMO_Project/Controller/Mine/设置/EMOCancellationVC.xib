@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="EMOCancellationVC">
+            <connections>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="736"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="AOU-vY-fPV">
+                    <rect key="frame" x="10" y="10" width="394" height="283"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="注销账号有以下风险" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="L2e-H7-dGK">
+                            <rect key="frame" x="16" y="25" width="219" height="29"/>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="24"/>
+                            <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="所有产品数据将无法找回" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="XEW-ZY-ubd">
+                            <rect key="frame" x="15" y="79" width="180" height="20"/>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                            <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KuN-sM-s3m">
+                            <rect key="frame" x="15" y="109" width="364" height="62.5"/>
+                            <string key="text">1.账号注销后，账号信息，身份信息，联系人信息,授权信息将被全部清除且无法恢复。
+2.送礼明细，交易记录，虚拟货币，背包道具，余额等都将作废且无法恢复。</string>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="13"/>
+                            <color key="textColor" red="0.33333333333333331" green="0.33333333333333331" blue="0.33333333333333331" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="所有产品数据将无法找回" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fDy-1A-Qsv">
+                            <rect key="frame" x="15" y="196.5" width="180" height="20"/>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                            <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="账号一旦注销,将无法再次使用账号登录平台，且同时会解除第三方账号的绑定关系。" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dO6-Hd-ThZ">
+                            <rect key="frame" x="15" y="226.5" width="364" height="31.5"/>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="13"/>
+                            <color key="textColor" red="0.33333333329999998" green="0.33333333329999998" blue="0.33333333329999998" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="fDy-1A-Qsv" firstAttribute="leading" secondItem="AOU-vY-fPV" secondAttribute="leading" constant="15" id="2UN-CJ-XBW"/>
+                        <constraint firstAttribute="bottom" secondItem="dO6-Hd-ThZ" secondAttribute="bottom" constant="25" id="696-7J-98q"/>
+                        <constraint firstItem="L2e-H7-dGK" firstAttribute="top" secondItem="AOU-vY-fPV" secondAttribute="top" constant="25" id="Iyo-CG-88T"/>
+                        <constraint firstItem="L2e-H7-dGK" firstAttribute="leading" secondItem="AOU-vY-fPV" secondAttribute="leading" constant="16" id="PwY-M3-AMi"/>
+                        <constraint firstItem="fDy-1A-Qsv" firstAttribute="top" secondItem="KuN-sM-s3m" secondAttribute="bottom" constant="25" id="axb-mN-s8V"/>
+                        <constraint firstItem="dO6-Hd-ThZ" firstAttribute="leading" secondItem="AOU-vY-fPV" secondAttribute="leading" constant="15" id="bc0-Hc-QnS"/>
+                        <constraint firstItem="XEW-ZY-ubd" firstAttribute="leading" secondItem="AOU-vY-fPV" secondAttribute="leading" constant="15" id="buI-DL-ah8"/>
+                        <constraint firstItem="dO6-Hd-ThZ" firstAttribute="top" secondItem="fDy-1A-Qsv" secondAttribute="bottom" constant="10" id="eeO-ra-Lmu"/>
+                        <constraint firstItem="XEW-ZY-ubd" firstAttribute="top" secondItem="L2e-H7-dGK" secondAttribute="bottom" constant="25" id="lvk-RU-2iL"/>
+                        <constraint firstItem="KuN-sM-s3m" firstAttribute="top" secondItem="XEW-ZY-ubd" secondAttribute="bottom" constant="10" id="oU9-mQ-LGE"/>
+                        <constraint firstAttribute="trailing" secondItem="dO6-Hd-ThZ" secondAttribute="trailing" constant="15" id="oeB-bG-IKH"/>
+                        <constraint firstAttribute="trailing" secondItem="KuN-sM-s3m" secondAttribute="trailing" constant="15" id="vc2-es-5zX"/>
+                        <constraint firstItem="KuN-sM-s3m" firstAttribute="leading" secondItem="AOU-vY-fPV" secondAttribute="leading" constant="15" id="x9K-si-R7E"/>
+                    </constraints>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="yy_radius">
+                            <real key="value" value="10"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </view>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="czz-9t-WoE">
+                    <rect key="frame" x="87" y="590" width="240" height="46"/>
+                    <color key="backgroundColor" red="0.53333333329999999" green="0.52549019610000003" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="46" id="KrF-nP-wsr"/>
+                        <constraint firstAttribute="width" constant="240" id="Qtt-hV-PPT"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                    <state key="normal" title="已清楚风险，确定继续">
+                        <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </state>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="yy_radius">
+                            <real key="value" value="23"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="buttonAction:" destination="-1" eventType="touchUpInside" id="bzU-Lt-OHg"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" systemColor="systemOrangeColor"/>
+            <constraints>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="bottom" secondItem="czz-9t-WoE" secondAttribute="bottom" constant="100" id="IN2-f8-KLw"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="AOU-vY-fPV" secondAttribute="trailing" constant="10" id="LaC-er-FN8"/>
+                <constraint firstItem="czz-9t-WoE" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="ab2-Xl-9LO"/>
+                <constraint firstItem="AOU-vY-fPV" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" constant="10" id="b98-M4-wTv"/>
+                <constraint firstItem="AOU-vY-fPV" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" constant="10" id="jNX-Vx-mbQ"/>
+            </constraints>
+            <point key="canvasLocation" x="-497" y="-3"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.58431372549019611" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

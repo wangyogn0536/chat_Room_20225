@@ -1,0 +1,12 @@
+${PODS_ROOT}/Target Support Files/Pods-EMO_Project/Pods-EMO_Project-frameworks.sh
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RCTinyGameLib/SudMGP.framework/SudMGP
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RCVoiceRoomLib/RCVoiceRoomLib.framework/RCVoiceRoomLib
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudIM/ChatRoom/RongChatRoom.framework/RongChatRoom
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudIM/CustomerService/RongCustomerService.framework/RongCustomerService
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudIM/Discussion/RongDiscussion.framework/RongDiscussion
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudIM/IMLib/RongIMLib.framework/RongIMLib
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudIM/IMLibCore/RongIMLibCore.framework/RongIMLibCore
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudIM/PublicService/RongPublicService.framework/RongPublicService
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudRTC/RongCallLib/RongCallLib.framework/RongCallLib
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudRTC/RongRTCLib/RongRTCLib.framework/RongRTCLib
+${PODS_XCFRAMEWORKS_BUILD_DIR}/RongCloudRTC/RongRTCPlayer/RongRTCPlayer.framework/RongRTCPlayer

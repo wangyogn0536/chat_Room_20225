@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="EMOReportPhotoCell">
+            <rect key="frame" x="0.0" y="0.0" width="266" height="262"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="266" height="262"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="rDe-br-dRj">
+                        <rect key="frame" x="0.0" y="10" width="256" height="242"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="yy_radius">
+                                <real key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8NT-zM-5fV">
+                        <rect key="frame" x="241" y="0.0" width="25" height="25"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="25" id="aN4-hX-SqK"/>
+                            <constraint firstAttribute="height" constant="25" id="tcN-8D-8HB"/>
+                        </constraints>
+                        <state key="normal" image="EMO_delete_img"/>
+                        <connections>
+                            <action selector="deleteAction:" destination="gTV-IL-0wX" eventType="touchUpInside" id="azi-as-hfZ"/>
+                        </connections>
+                    </button>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="SEy-5g-ep8"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="rDe-br-dRj" secondAttribute="trailing" constant="10" id="CgC-to-XLw"/>
+                <constraint firstItem="rDe-br-dRj" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="Fzi-GV-46z"/>
+                <constraint firstAttribute="bottom" secondItem="rDe-br-dRj" secondAttribute="bottom" constant="10" id="M19-dj-rPN"/>
+                <constraint firstAttribute="trailing" secondItem="8NT-zM-5fV" secondAttribute="trailing" id="XHS-xh-ctV"/>
+                <constraint firstItem="8NT-zM-5fV" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="Y8l-HT-Rz3"/>
+                <constraint firstItem="rDe-br-dRj" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="10" id="fC3-IS-U1P"/>
+            </constraints>
+            <size key="customSize" width="266" height="262"/>
+            <connections>
+                <outlet property="deleteBtn" destination="8NT-zM-5fV" id="h8E-zX-hLe"/>
+                <outlet property="imgView" destination="rDe-br-dRj" id="g1V-NT-u1B"/>
+            </connections>
+            <point key="canvasLocation" x="32" y="155"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="EMO_delete_img" width="128" height="128"/>
+    </resources>
+</document>

@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21225" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21207"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="756" id="KGk-i7-Jjw" customClass="EMOAuthenticationCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="756"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="756"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="认证信息" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NbV-Dp-ReK">
+                        <rect key="frame" x="14.999999999999996" y="0.0" width="61.666666666666657" height="32"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="32" id="Kvp-0R-GiI"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                        <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="真实姓名：" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rE3-b5-bPQ">
+                        <rect key="frame" x="36.000000000000007" y="82" width="71.666666666666686" height="17"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                        <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="身份证号：" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EUY-5U-1lc">
+                        <rect key="frame" x="36.000000000000007" y="156" width="71.666666666666686" height="17"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                        <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="MtG-P1-BBP">
+                        <rect key="frame" x="123.66666666666667" y="68" width="176.33333333333331" height="45"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="45" id="PR6-k0-oAz"/>
+                        </constraints>
+                        <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                        <textInputTraits key="textInputTraits"/>
+                    </textField>
+                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="IyF-Xr-tb4">
+                        <rect key="frame" x="123.66666666666667" y="142" width="176.33333333333331" height="45"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="45" id="AZC-9o-dZ8"/>
+                        </constraints>
+                        <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                        <textInputTraits key="textInputTraits"/>
+                    </textField>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="认证须知" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eJS-Nn-hk5">
+                        <rect key="frame" x="14.999999999999996" y="416.33333333333331" width="61.666666666666657" height="32"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="32" id="gn1-82-CEG"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                        <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pew-vi-Nzz">
+                        <rect key="frame" x="25" y="460.33333333333331" width="270" height="71.666666666666686"/>
+                        <string key="text">1.该认证仅支持中国内地用户(不含港澳台地区)。
+2.请确保填写的身份证信息真实并与本人一致。
+3.您的身份信息仅用于身份验证，未经本人同意不会用于其他 用途。 
+4.实名认证后不支持解除认证功能。</string>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                        <color key="textColor" red="0.57254901960000004" green="0.57254901960000004" blue="0.57254901960000004" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="2Nk-10-uME">
+                        <rect key="frame" x="40.666666666666671" y="699.66666666666663" width="238.66666666666663" height="30"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="提交代表您已同意EMO" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aOJ-6d-ise">
+                                <rect key="frame" x="0.0" y="0.0" width="104.66666666666667" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                <color key="textColor" red="0.57254901960000004" green="0.57254901960000004" blue="0.57254901960000004" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uMU-d7-Kyg">
+                                <rect key="frame" x="104.66666666666669" y="0.0" width="62" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                <state key="normal" title="《用户协议》">
+                                    <color key="titleColor" red="0.53333333329999999" green="0.52549019610000003" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                </state>
+                                <connections>
+                                    <action selector="buttonAction:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="gYp-zX-9VA"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="和" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nxE-vg-xh0">
+                                <rect key="frame" x="166.66666666666669" y="0.0" width="10" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                <color key="textColor" red="0.57254901960000004" green="0.57254901960000004" blue="0.57254901960000004" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DIO-oc-Z1W">
+                                <rect key="frame" x="176.66666666666669" y="0.0" width="62" height="30"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                <state key="normal" title="《隐私协议》">
+                                    <color key="titleColor" red="0.53333333329999999" green="0.52549019610000003" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                </state>
+                                <connections>
+                                    <action selector="buttonAction:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="mmp-7w-366"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="uMU-d7-Kyg" firstAttribute="leading" secondItem="aOJ-6d-ise" secondAttribute="trailing" id="0VS-3c-kG9"/>
+                            <constraint firstAttribute="bottom" secondItem="aOJ-6d-ise" secondAttribute="bottom" id="2Oi-qt-tF7"/>
+                            <constraint firstItem="nxE-vg-xh0" firstAttribute="leading" secondItem="uMU-d7-Kyg" secondAttribute="trailing" id="8qw-fU-hg6"/>
+                            <constraint firstItem="DIO-oc-Z1W" firstAttribute="leading" secondItem="nxE-vg-xh0" secondAttribute="trailing" id="A2q-Wc-j8S"/>
+                            <constraint firstItem="aOJ-6d-ise" firstAttribute="leading" secondItem="2Nk-10-uME" secondAttribute="leading" id="ErH-YD-5XP"/>
+                            <constraint firstItem="nxE-vg-xh0" firstAttribute="top" secondItem="2Nk-10-uME" secondAttribute="top" id="Fde-PP-E5U"/>
+                            <constraint firstAttribute="bottom" secondItem="nxE-vg-xh0" secondAttribute="bottom" id="O8s-96-jV2"/>
+                            <constraint firstAttribute="bottom" secondItem="DIO-oc-Z1W" secondAttribute="bottom" id="XL0-IM-Vzb"/>
+                            <constraint firstItem="uMU-d7-Kyg" firstAttribute="top" secondItem="2Nk-10-uME" secondAttribute="top" id="aiv-qR-PZ8"/>
+                            <constraint firstAttribute="trailing" secondItem="DIO-oc-Z1W" secondAttribute="trailing" id="lwe-aG-JfU"/>
+                            <constraint firstItem="DIO-oc-Z1W" firstAttribute="top" secondItem="2Nk-10-uME" secondAttribute="top" id="p0p-bX-REs"/>
+                            <constraint firstAttribute="height" constant="30" id="qt2-tG-s5c"/>
+                            <constraint firstItem="aOJ-6d-ise" firstAttribute="top" secondItem="2Nk-10-uME" secondAttribute="top" id="vVU-Xn-r1I"/>
+                            <constraint firstAttribute="bottom" secondItem="uMU-d7-Kyg" secondAttribute="bottom" id="xwc-7z-ewL"/>
+                        </constraints>
+                    </view>
+                    <button opaque="NO" clipsSubviews="YES" tag="3" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zXC-8S-AMn">
+                        <rect key="frame" x="40" y="602" width="240" height="92.666666666666629"/>
+                        <state key="normal" image="EMO_mine_40"/>
+                        <connections>
+                            <action selector="buttonAction:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="GlP-wO-6jl"/>
+                        </connections>
+                    </button>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="请上传身份证照片" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="699-OX-klL">
+                        <rect key="frame" x="15.000000000000007" y="209" width="122.66666666666669" height="32"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="32" id="Uel-9E-jrT"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                        <color key="textColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.078431372550000003" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="保证照片完整、清晰" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="paO-ol-ln0">
+                        <rect key="frame" x="15" y="239" width="111" height="15"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                        <color key="textColor" red="0.57254901960000004" green="0.57254901960000004" blue="0.57254901960000004" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" tag="4" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="omb-PC-2lg">
+                        <rect key="frame" x="25.000000000000007" y="277" width="122.66666666666669" height="84.333333333333314"/>
+                        <constraints>
+                            <constraint firstAttribute="width" secondItem="omb-PC-2lg" secondAttribute="height" multiplier="16:11" id="MDf-gF-VVv"/>
+                        </constraints>
+                        <state key="normal" backgroundImage="EMO_mine_81"/>
+                        <connections>
+                            <action selector="buttonAction:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="0Tt-ky-4sk"/>
+                        </connections>
+                    </button>
+                    <button opaque="NO" tag="5" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bvQ-55-ev0">
+                        <rect key="frame" x="172.66666666666666" y="277" width="122.33333333333334" height="84.333333333333314"/>
+                        <constraints>
+                            <constraint firstAttribute="width" secondItem="bvQ-55-ev0" secondAttribute="height" multiplier="16:11" id="LHo-MH-Uh6"/>
+                        </constraints>
+                        <state key="normal" backgroundImage="EMO_mine_82"/>
+                        <connections>
+                            <action selector="buttonAction:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="G6f-3p-YEV"/>
+                        </connections>
+                    </button>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="上传人像面" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rbx-7s-Oht">
+                        <rect key="frame" x="55.666666666666657" y="376.33333333333331" width="61.333333333333343" height="15"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                        <color key="textColor" red="0.57254901960000004" green="0.57254901960000004" blue="0.57254901960000004" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="上传国徽面" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ick-Fa-mb1">
+                        <rect key="frame" x="203" y="376.33333333333331" width="61.666666666666686" height="15"/>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                        <color key="textColor" red="0.57254901960000004" green="0.57254901960000004" blue="0.57254901960000004" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="MtG-P1-BBP" firstAttribute="leading" secondItem="rE3-b5-bPQ" secondAttribute="trailing" constant="16" id="0cy-sv-5vW"/>
+                    <constraint firstItem="eJS-Nn-hk5" firstAttribute="top" secondItem="Rbx-7s-Oht" secondAttribute="bottom" constant="25" id="0ra-YZ-0ZZ"/>
+                    <constraint firstItem="MtG-P1-BBP" firstAttribute="centerY" secondItem="rE3-b5-bPQ" secondAttribute="centerY" id="0zd-j7-Is2"/>
+                    <constraint firstItem="rE3-b5-bPQ" firstAttribute="top" secondItem="NbV-Dp-ReK" secondAttribute="bottom" constant="50" id="2aA-yG-RdC"/>
+                    <constraint firstItem="pew-vi-Nzz" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="25" id="356-tz-ngA"/>
+                    <constraint firstItem="omb-PC-2lg" firstAttribute="top" secondItem="paO-ol-ln0" secondAttribute="bottom" constant="23" id="4Ff-4o-2G3"/>
+                    <constraint firstItem="EUY-5U-1lc" firstAttribute="top" secondItem="rE3-b5-bPQ" secondAttribute="bottom" constant="57" id="93V-b2-07h"/>
+                    <constraint firstItem="bvQ-55-ev0" firstAttribute="width" secondItem="omb-PC-2lg" secondAttribute="width" id="A3w-J8-crs"/>
+                    <constraint firstItem="699-OX-klL" firstAttribute="top" secondItem="EUY-5U-1lc" secondAttribute="bottom" constant="36" id="Br4-Pt-ahC"/>
+                    <constraint firstItem="eJS-Nn-hk5" firstAttribute="leading" secondItem="699-OX-klL" secondAttribute="leading" id="MgF-5B-R8l"/>
+                    <constraint firstItem="2Nk-10-uME" firstAttribute="centerX" secondItem="H2p-sc-9uM" secondAttribute="centerX" id="MwY-Cm-lIe"/>
+                    <constraint firstItem="eJS-Nn-hk5" firstAttribute="leading" secondItem="NbV-Dp-ReK" secondAttribute="leading" id="N3r-li-8hZ"/>
+                    <constraint firstItem="ick-Fa-mb1" firstAttribute="centerX" secondItem="bvQ-55-ev0" secondAttribute="centerX" id="Sou-42-DjU"/>
+                    <constraint firstAttribute="trailing" secondItem="pew-vi-Nzz" secondAttribute="trailing" constant="25" id="TEd-2m-ees"/>
+                    <constraint firstItem="pew-vi-Nzz" firstAttribute="top" secondItem="eJS-Nn-hk5" secondAttribute="bottom" constant="12" id="U5R-Se-eD4"/>
+                    <constraint firstItem="omb-PC-2lg" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="25" id="VOd-Id-jLk"/>
+                    <constraint firstItem="bvQ-55-ev0" firstAttribute="leading" secondItem="omb-PC-2lg" secondAttribute="trailing" constant="25" id="Wg1-1x-xjs"/>
+                    <constraint firstItem="NbV-Dp-ReK" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="Wsh-59-MBH"/>
+                    <constraint firstItem="rE3-b5-bPQ" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="36" id="Yoc-Ip-daz"/>
+                    <constraint firstItem="NbV-Dp-ReK" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="abW-uN-clg"/>
+                    <constraint firstAttribute="trailing" secondItem="MtG-P1-BBP" secondAttribute="trailing" constant="20" id="atp-pX-xoW"/>
+                    <constraint firstItem="EUY-5U-1lc" firstAttribute="leading" secondItem="rE3-b5-bPQ" secondAttribute="leading" id="auL-Yp-GAO"/>
+                    <constraint firstItem="2Nk-10-uME" firstAttribute="top" secondItem="zXC-8S-AMn" secondAttribute="bottom" constant="5" id="b7Z-fF-s4d"/>
+                    <constraint firstAttribute="bottom" secondItem="2Nk-10-uME" secondAttribute="bottom" constant="26.5" id="dOM-fM-556"/>
+                    <constraint firstItem="paO-ol-ln0" firstAttribute="leading" secondItem="699-OX-klL" secondAttribute="leading" id="hD7-g2-Ahy"/>
+                    <constraint firstItem="bvQ-55-ev0" firstAttribute="top" secondItem="omb-PC-2lg" secondAttribute="top" id="hwU-Qb-KfQ"/>
+                    <constraint firstItem="paO-ol-ln0" firstAttribute="top" secondItem="699-OX-klL" secondAttribute="bottom" constant="-2" id="jVC-5V-07P"/>
+                    <constraint firstItem="IyF-Xr-tb4" firstAttribute="trailing" secondItem="MtG-P1-BBP" secondAttribute="trailing" id="jxz-Eb-FNn"/>
+                    <constraint firstItem="Rbx-7s-Oht" firstAttribute="top" secondItem="omb-PC-2lg" secondAttribute="bottom" constant="15" id="kAb-bt-qUE"/>
+                    <constraint firstItem="zXC-8S-AMn" firstAttribute="top" secondItem="pew-vi-Nzz" secondAttribute="bottom" constant="70" id="ooG-m9-yM9"/>
+                    <constraint firstItem="zXC-8S-AMn" firstAttribute="centerX" secondItem="H2p-sc-9uM" secondAttribute="centerX" id="ooR-i9-fdQ"/>
+                    <constraint firstItem="ick-Fa-mb1" firstAttribute="top" secondItem="bvQ-55-ev0" secondAttribute="bottom" constant="15" id="p48-WI-eNF"/>
+                    <constraint firstItem="bvQ-55-ev0" firstAttribute="width" secondItem="bvQ-55-ev0" secondAttribute="height" multiplier="16:11" id="rya-cy-Tbe"/>
+                    <constraint firstItem="IyF-Xr-tb4" firstAttribute="centerY" secondItem="EUY-5U-1lc" secondAttribute="centerY" id="tIJ-he-QyI"/>
+                    <constraint firstItem="Rbx-7s-Oht" firstAttribute="centerX" secondItem="omb-PC-2lg" secondAttribute="centerX" id="whf-a3-dxw"/>
+                    <constraint firstItem="IyF-Xr-tb4" firstAttribute="leading" secondItem="MtG-P1-BBP" secondAttribute="leading" id="yM1-4Y-pa4"/>
+                    <constraint firstAttribute="trailing" secondItem="bvQ-55-ev0" secondAttribute="trailing" constant="25" id="zSM-Ij-Se8"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="cardTF" destination="IyF-Xr-tb4" id="1T1-gu-mNG"/>
+                <outlet property="nameTF" destination="MtG-P1-BBP" id="las-1l-kEa"/>
+                <outlet property="positiveBtn" destination="omb-PC-2lg" id="C9d-vi-2Qd"/>
+                <outlet property="reverseBtn" destination="bvQ-55-ev0" id="nGF-L3-Phb"/>
+            </connections>
+            <point key="canvasLocation" x="-481.15942028985512" y="126.5625"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="EMO_mine_40" width="240" height="44"/>
+        <image name="EMO_mine_81" width="144" height="99"/>
+        <image name="EMO_mine_82" width="144" height="99"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

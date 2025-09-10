@@ -1,0 +1,570 @@
+//
+//  EMOOrderShowView.m
+//  EMO_Project
+//
+//  Created by zhangzhao on 2022/6/28.
+//
+
+#import "EMOOrderShowView.h"
+
+@interface EMOOrderShowSingleView : UIView
+
+@property(nonatomic,strong)UILabel * titleLab;
+
+@property(nonatomic,strong)UILabel * contentLab;
+
+@end
+
+@implementation EMOOrderShowSingleView
+
+-(instancetype)init
+{
+    if (self=[super init])
+    {
+        [self addSubview:self.titleLab];
+        [self addSubview:self.contentLab];
+        
+        self.titleLab.sd_layout
+        .leftSpaceToView(self, 15)
+        .centerYEqualToView(self)
+        .heightIs(23);
+        [self.titleLab setSingleLineAutoResizeWithMaxWidth:100];
+        
+        self.contentLab.sd_layout
+        .leftSpaceToView(self.titleLab, 0)
+        .rightSpaceToView(self, 15)
+        .centerYEqualToView(self)
+        .heightIs(23);
+        
+    }
+    return self;
+}
+- (UILabel *)titleLab
+{
+    if (!_titleLab)
+    {
+        _titleLab=[UILabel labelWithFont:PFSCRegular(14) textColor:@"#888888" textAlignment:NSTextAlignmentLeft];
+    }
+    return _titleLab;
+}
+- (UILabel *)contentLab
+{
+    if (!_contentLab)
+    {
+        _contentLab=[UILabel labelWithFont:PFSCRegular(14) textColor:@"#444444" textAlignment:NSTextAlignmentLeft];
+    }
+    return _contentLab;
+}
+
+
+@end
+
+@interface EMOOrderShowView ()
+
+@property(nonatomic,strong)UIView * bgView;
+
+@property(nonatomic,strong)UIImageView * userImgView;
+
+@property(nonatomic,strong)UILabel * userTitleLab;
+
+@property(nonatomic,strong)UIImageView * tipImgView;
+
+@property(nonatomic,strong)UILabel * tipTitleLab;
+
+@property(nonatomic,strong)UIView * lineView;
+
+
+@property(nonatomic,strong)EMOOrderShowSingleView * typeView;
+
+@property(nonatomic,strong)EMOOrderShowSingleView * wayView;
+
+@property(nonatomic,strong)EMOOrderShowSingleView * unitView;
+
+@property(nonatomic,strong)EMOOrderShowSingleView * numView;
+
+
+
+@property(nonatomic,strong)UILabel * allLab;
+
+@property(nonatomic,strong)UILabel * moneyLab;
+
+@property(nonatomic,strong)UIImageView * unitImgView;
+
+@property(nonatomic,strong)UILabel * timeLab;
+
+@property(nonatomic,strong)UIButton * rightBtn;
+@property(nonatomic,strong)UIButton * leftBtn;
+
+@end
+
+@implementation EMOOrderShowView
+-(instancetype)initWithFrame:(CGRect)frame
+{
+    if (self=[super initWithFrame:frame])
+    {
+        self.backgroundColor = KClearColor;
+        [self setupSubViews];
+    }
+    return self;
+}
+
+-(void)setupSubViews
+{
+    [self addSubview:self.bgView];
+    [self.bgView addSubview:self.userImgView];
+    [self.bgView addSubview:self.userTitleLab];
+    [self.bgView addSubview:self.tipTitleLab];
+    [self.bgView addSubview:self.tipImgView];
+    [self.bgView addSubview:self.lineView];
+    [self.bgView addSubview:self.typeView];
+    [self.bgView addSubview:self.wayView];
+    [self.bgView addSubview:self.unitView];
+    [self.bgView addSubview:self.numView];
+    [self.bgView addSubview:self.allLab];
+    [self.bgView addSubview:self.moneyLab];
+
+    [self.bgView addSubview:self.unitImgView];
+
+    [self.bgView addSubview:self.timeLab];
+
+    [self.bgView addSubview:self.rightBtn];
+    [self.bgView addSubview:self.leftBtn];
+
+}
+-(void)setupViewsLayout
+{
+
+    self.bgView.sd_resetLayout.spaceToSuperView(UIEdgeInsetsZero);
+
+
+    self.userImgView.sd_resetLayout
+    .leftSpaceToView(self.bgView, 15)
+    .topSpaceToView(self.bgView, 20)
+    .heightIs(46)
+    .widthEqualToHeight();
+    
+    self.userImgView.circle=YES;
+    
+    self.userTitleLab.sd_resetLayout
+    .centerYEqualToView(self.userImgView)
+    .leftSpaceToView(self.userImgView, 10)
+    .heightIs(20);
+    [self.userTitleLab setSingleLineAutoResizeWithMaxWidth:KSCREEN_W/2];
+
+
+    self.tipTitleLab.sd_resetLayout
+    .rightSpaceToView(self.bgView, 30)
+    .centerYEqualToView(self.userImgView)
+    .heightIs(20);
+    [self.tipTitleLab setSingleLineAutoResizeWithMaxWidth:100];
+
+
+    self.tipImgView.sd_resetLayout
+    .centerYEqualToView(self.userImgView)
+    .rightSpaceToView(self.tipTitleLab, 6)
+    .heightIs(6)
+    .widthEqualToHeight();
+    
+
+    self.lineView.sd_resetLayout
+    .leftSpaceToView(self.bgView, 15)
+    .rightSpaceToView(self.bgView, 15)
+    .topSpaceToView(self.userImgView, 7)
+    .heightIs(.5);
+    
+
+    self.typeView.sd_resetLayout
+    .leftSpaceToView(self.bgView, 0)
+    .rightSpaceToView(self.bgView, 0)
+    .topSpaceToView(self.lineView, 10)
+    .heightIs(23);
+
+
+    self.wayView.sd_resetLayout
+    .leftSpaceToView(self.bgView, 0)
+    .rightSpaceToView(self.bgView, 0)
+    .topSpaceToView(self.typeView, 5)
+    .heightIs(23);
+
+
+    self.unitView.sd_resetLayout
+    .leftSpaceToView(self.bgView, 0)
+    .rightSpaceToView(self.bgView, 0)
+    .topSpaceToView(self.wayView, 5)
+    .heightIs(23);
+
+
+    self.numView.sd_resetLayout
+    .leftSpaceToView(self.bgView, 0)
+    .rightSpaceToView(self.bgView, 0)
+    .topSpaceToView(self.unitView, 10)
+    .heightIs(23);
+
+
+    self.allLab.sd_resetLayout
+    .leftSpaceToView(self.bgView, 15)
+    .topSpaceToView(self.numView, 10)
+    .heightIs(22);
+    [self.allLab setSingleLineAutoResizeWithMaxWidth:100];
+
+    self.moneyLab.sd_resetLayout
+    .leftSpaceToView(self.allLab, 10)
+    .centerYEqualToView(self.allLab)
+    .heightIs(23);
+    [self.moneyLab setSingleLineAutoResizeWithMaxWidth:100];
+
+    self.unitImgView.sd_resetLayout
+    .centerYEqualToView(self.moneyLab)
+    .leftSpaceToView(self.moneyLab, 9)
+    .heightIs(13)
+    .widthEqualToHeight();
+
+
+    self.timeLab.sd_resetLayout
+    .leftSpaceToView(self.bgView, 15)
+    .topSpaceToView(self.allLab, 0)
+    .heightIs(14);
+    [self.timeLab setSingleLineAutoResizeWithMaxWidth:KSCREEN_W/2];
+
+    self.rightBtn.sd_resetLayout
+    .rightSpaceToView(self.bgView, 15)
+    .topSpaceToView(self.numView, 15)
+    .heightIs(33)
+    .widthIs(73);
+    
+    self.leftBtn.sd_resetLayout
+    .rightSpaceToView(self.rightBtn, 15)
+    .centerYEqualToView(self.rightBtn)
+    .heightIs(33)
+    .widthIs(73);
+    self.rightBtn.borderColor=FCOLOR(@"#999999");
+    self.leftBtn.borderColor=FCOLOR(@"#999999");
+    self.rightBtn.borderWidth=.5;
+    self.rightBtn.circle=YES;
+    self.leftBtn.circle=YES;
+    self.leftBtn.borderWidth=.5;
+
+
+    [self.bgView setupAutoHeightWithBottomView:self.leftBtn bottomMargin:25];
+
+    self.bgView.cornerRadius=10;
+    
+    [self setupAutoHeightWithBottomView:self.bgView bottomMargin:0];
+}
+- (void)setDataModel:(EMOOrderModel *)dataModel
+{
+    _dataModel=dataModel;
+    [self setupViewsLayout];
+
+    [self.userImgView sd_setImageWithURL:[NSURL URLWithString:dataModel.avatar] placeholderImage:DEFAULT_USER_HEADIMG];
+    self.userTitleLab.text=dataModel.nickname;
+
+    NSString * rightStr;
+    NSString * leftStr;
+
+    NSString * rightColor;
+    NSString * leftColor;
+
+    NSString * rightBorderColor;
+    NSString * leftBorderColor;
+    
+    NSString * rightBKColor;
+    NSString * leftBKColor;
+
+    BOOL isBoss =dataModel.play_user_id.integerValue==USER.info.user_id?NO:YES;
+    
+    if (dataModel.status==0)
+    {
+        self.tipTitleLab.text=@"待开始";
+        [self.tipTitleLab setTextColor:FCOLOR(@"#ED6F71")];
+        [self.tipImgView setImage:IMAGE(@"订单待开始")];
+        if (isBoss)
+        {
+            rightStr=@"取消订单";
+            rightBorderColor=@"#999999";
+            rightColor=@"#999999";
+            rightBKColor=@"#ffffff";
+        }else
+        {
+            rightStr=@"接受订单";
+            rightBorderColor=@"#916BFE";
+            rightColor=@"#ffffff";
+            rightBKColor=@"#916BFE";
+
+            leftStr=@"取消订单";
+            leftColor=@"#999999";
+            leftBorderColor=@"#999999";
+            leftBKColor=@"#ffffff";
+        }
+    }else if (dataModel.status==1)
+    {
+        self.tipTitleLab.text=@"服务中";
+        [self.tipTitleLab setTextColor:FCOLOR(@"#12D61B")];
+
+        [self.tipImgView setImage:IMAGE(@"订单服务中")];
+        if (isBoss)
+        {
+            rightStr=@"完成订单";
+            rightBorderColor=@"#916BFE";
+            rightColor=@"#ffffff";
+            rightBKColor=@"#916BFE";
+
+            leftStr=@"投诉";
+            leftColor=@"#999999";
+            leftBorderColor=@"#999999";
+            leftBKColor=@"#ffffff";
+        }else
+        {
+            rightStr=@"取消订单";
+            rightBorderColor=@"#CCCCCC";
+            rightColor=@"#999999";
+            rightBKColor=@"#ffffff";
+        }
+
+    }else if (dataModel.status==2)
+    {
+        self.tipTitleLab.text=@"已完成";
+        [self.tipTitleLab setTextColor:FCOLOR(@"#12D61B")];
+
+        [self.tipImgView setImage:IMAGE(@"订单完成")];
+        if (isBoss)
+        {
+            rightStr=@"再来一单";
+            rightBorderColor=@"#916BFE";
+            rightColor=@"#ffffff";
+            rightBKColor=@"#916BFE";
+
+        }else
+        {
+            rightStr=@"联系TA";
+            rightBorderColor=@"#916BFE";
+            rightColor=@"#ffffff";
+            rightBKColor=@"#916BFE";
+        }
+
+    }else if (dataModel.status==3)
+    {
+        self.tipTitleLab.text=@"已取消";
+        [self.tipTitleLab setTextColor:FCOLOR(@"#999999")];
+
+        [self.tipImgView setImage:IMAGE(@"订单取消")];
+        if (isBoss)
+        {
+            rightStr=@"再来一单";
+            rightBorderColor=@"#916BFE";
+            rightColor=@"#ffffff";
+            rightBKColor=@"#916BFE";
+        }else
+        {
+            rightStr=@"联系TA";
+            rightBorderColor=@"#916BFE";
+            rightColor=@"#ffffff";
+            rightBKColor=@"#916BFE";
+        }
+    }
+    self.typeView.contentLab.text=dataModel.order_title;
+    self.wayView.contentLab.text=dataModel.order_type_name;
+    self.unitView.contentLab.text=dataModel.unit;
+    self.numView.contentLab.text=FORMAT(@"x%@",dataModel.num);
+    
+    self.moneyLab.text=dataModel.price;
+    self.timeLab.text=dataModel.created_at;
+    
+    
+    [self.rightBtn setTitle:rightStr forState:UIControlStateNormal];
+    [self.rightBtn setBackgroundColor:FCOLOR(rightBKColor)];
+    [self.rightBtn setTitleColor:FCOLOR(rightColor) forState:UIControlStateNormal];
+    self.rightBtn.borderColor=FCOLOR(rightBorderColor);
+    self.rightBtn.borderWidth=.5;
+    self.rightBtn.circle=YES;
+    self.leftBtn.circle=YES;
+    self.leftBtn.borderWidth=.5;
+
+    
+    [self.leftBtn setTitle:leftStr forState:UIControlStateNormal];
+    [self.leftBtn setBackgroundColor:FCOLOR(leftBKColor)];
+    [self.leftBtn setTitleColor:FCOLOR(leftColor) forState:UIControlStateNormal];
+    self.leftBtn.borderColor=FCOLOR(leftBorderColor);
+
+    [self.rightBtn setHidden:KStringIsNull(rightStr)];
+
+    [self.leftBtn setHidden:KStringIsNull(leftStr)];
+
+}
+
+#pragma mark lazy
+
+- (UIView *)bgView
+{
+    if (!_bgView)
+    {
+        _bgView=[UIView new];
+        _bgView.backgroundColor=WhiteColor;
+    }
+    return _bgView;
+}
+- (UIImageView *)userImgView
+{
+    if (!_userImgView)
+    {
+        _userImgView =[UIImageView new];
+        [_userImgView setImage:IMAGE(@"卡片-4")];
+        _userImgView.contentMode=UIViewContentModeScaleAspectFill;
+        _userImgView.clipsToBounds=YES;
+    }
+    return _userImgView;
+}
+- (UILabel *)userTitleLab
+{
+    if (!_userTitleLab)
+    {
+        _userTitleLab=[UILabel labelWithFont:PFSCMedium(16) textColor:@"#333333" textAlignment:NSTextAlignmentLeft];
+    }
+    return _userTitleLab;
+}
+
+
+- (UIImageView *)tipImgView
+{
+    if (!_tipImgView)
+    {
+        _tipImgView =[UIImageView new];
+        [_tipImgView setImage:IMAGE(@"卡片-4")];
+        _tipImgView.contentMode=UIViewContentModeScaleAspectFill;
+        _tipImgView.clipsToBounds=YES;
+    }
+    return _tipImgView;
+}
+- (UILabel *)tipTitleLab
+{
+    if (!_tipTitleLab)
+    {
+        _tipTitleLab=[UILabel labelWithFont:PFSCRegular(12) textColor:@"#12D61B" textAlignment:NSTextAlignmentLeft];
+    }
+    return _tipTitleLab;
+}
+- (UIView *)lineView
+{
+    if (!_lineView)
+    {
+        _lineView=[UIView new];
+        _lineView.backgroundColor=FCOLOR(@"#EFEFEF");
+    }
+    return _lineView;
+}
+
+- (EMOOrderShowSingleView *)typeView
+{
+    if (!_typeView)
+    {
+        _typeView=[EMOOrderShowSingleView new];
+        _typeView.titleLab.text=@"订单类型：";
+    }
+    return _typeView;
+}
+- (EMOOrderShowSingleView *)wayView
+{
+    if (!_wayView)
+    {
+        _wayView=[EMOOrderShowSingleView new];
+        _wayView.titleLab.text=@"陪伴方式：";
+    }
+    return _wayView;
+}
+
+- (EMOOrderShowSingleView *)unitView
+{
+    if (!_unitView)
+    {
+        _unitView=[EMOOrderShowSingleView new];
+        _unitView.titleLab.text=@"订单单位：";
+    }
+    return _unitView;
+}
+
+- (EMOOrderShowSingleView *)numView
+{
+    if (!_numView)
+    {
+        _numView=[EMOOrderShowSingleView new];
+        _numView.titleLab.text=@"订单金额：";
+    }
+    return _numView;
+}
+
+- (UILabel *)allLab
+{
+    if (!_allLab)
+    {
+        _allLab=[UILabel labelWithFont:PFSCRegular(13) textColor:@"#333333" textAlignment:NSTextAlignmentLeft];
+        _allLab.text=@"总计";
+    }
+    return _allLab;
+}
+- (UILabel *)moneyLab
+{
+    if (!_moneyLab)
+    {
+        _moneyLab=[UILabel labelWithFont:PFSCMedium(21) textColor:@"#FF6080" textAlignment:NSTextAlignmentLeft];
+        _moneyLab.text=@"0";
+    }
+    return _moneyLab;
+}
+- (UIImageView *)unitImgView
+{
+    if (!_unitImgView)
+    {
+        _unitImgView =[UIImageView new];
+        [_unitImgView setImage:IMAGE(@"mine_jb")];
+        _unitImgView.contentMode=UIViewContentModeScaleAspectFill;
+        _unitImgView.clipsToBounds=YES;
+    }
+    return _unitImgView;
+
+}
+- (UILabel *)timeLab
+{
+    if (!_timeLab)
+    {
+        _timeLab=[UILabel labelWithFont:PFSCRegular(12) textColor:@"#888888" textAlignment:NSTextAlignmentLeft];
+        _timeLab.text=@"总计";
+    }
+    return _timeLab;
+}
+- (UIButton *)rightBtn
+{
+    if (!_rightBtn)
+    {
+        _rightBtn=[UIButton buttonWithTitle:@"" titleColor:@"#FFFFFF" font:PFSCRegular(13)];
+        [_rightBtn setBackgroundColor:FCOLOR(@"#916BFE")];
+        WS(weakSelf);
+        [_rightBtn addTouchHandler:^(UIButton * _Nonnull button) {
+            if (weakSelf.tapActionBlock)
+            {
+                weakSelf.tapActionBlock(button.titleLabel.text);
+            }
+        }];
+    }
+    return _rightBtn;
+}
+- (UIButton *)leftBtn
+{
+    if (!_leftBtn)
+    {
+        _leftBtn=[UIButton buttonWithTitle:@"" titleColor:@"#FFFFFF" font:PFSCRegular(13)];
+        [_leftBtn setBackgroundColor:FCOLOR(@"#916BFE")];
+        WS(weakSelf);
+        [_leftBtn addTouchHandler:^(UIButton * _Nonnull button) {
+            if (weakSelf.tapActionBlock)
+            {
+                weakSelf.tapActionBlock(button.titleLabel.text);
+            }
+
+        }];
+
+    }
+    return _leftBtn;
+}
+
+
+@end

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="221" id="KGk-i7-Jjw" customClass="EMOOfficialTitleCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="221"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="221"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="12:12" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="r4O-uR-J0e">
+                        <rect key="frame" x="33" y="0.0" width="254" height="44"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="44" id="tAI-M0-v6E"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                        <color key="textColor" red="0.57254901960000004" green="0.57254901960000004" blue="0.57254901960000004" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="iZe-h1-8US">
+                        <rect key="frame" x="33" y="44" width="254" height="177"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="严厉打击刷单诈骗公告" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Hun-S8-LkE">
+                                <rect key="frame" x="20" y="0.0" width="214" height="34"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="pBa-rs-QZJ"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="为防止不法分子发布诈骗信息来诱骗平台用户兼职刷单，造成刷单类诈骗，对广大用户造成不良影响和损失，我们郑重声明:严厉打击刷单类诈骗行为、严禁在本平台发布任何有关兼职刷单的信息。" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="J9C-88-GPa">
+                                <rect key="frame" x="20" y="34" width="214" height="133"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="13"/>
+                                <color key="textColor" red="0.62745098039215685" green="0.62745098039215685" blue="0.62745098039215685" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="J9C-88-GPa" secondAttribute="bottom" constant="10" id="7OR-6h-IBb"/>
+                            <constraint firstItem="Hun-S8-LkE" firstAttribute="top" secondItem="iZe-h1-8US" secondAttribute="top" id="8Fq-sZ-PiT"/>
+                            <constraint firstAttribute="trailing" secondItem="J9C-88-GPa" secondAttribute="trailing" constant="20" id="TvB-Er-sh1"/>
+                            <constraint firstAttribute="trailing" secondItem="Hun-S8-LkE" secondAttribute="trailing" constant="20" id="VYl-gx-Srx"/>
+                            <constraint firstItem="J9C-88-GPa" firstAttribute="leading" secondItem="iZe-h1-8US" secondAttribute="leading" constant="20" id="bU9-iE-ibF"/>
+                            <constraint firstItem="Hun-S8-LkE" firstAttribute="leading" secondItem="iZe-h1-8US" secondAttribute="leading" constant="20" id="egP-NZ-UKF"/>
+                            <constraint firstItem="J9C-88-GPa" firstAttribute="top" secondItem="Hun-S8-LkE" secondAttribute="bottom" id="rm8-C7-yL9"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="yy_radius">
+                                <real key="value" value="5"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="iZe-h1-8US" firstAttribute="trailing" secondItem="r4O-uR-J0e" secondAttribute="trailing" id="057-G3-OAq"/>
+                    <constraint firstItem="iZe-h1-8US" firstAttribute="top" secondItem="r4O-uR-J0e" secondAttribute="bottom" id="6ZE-y3-fsw"/>
+                    <constraint firstItem="r4O-uR-J0e" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="9up-yu-wAY"/>
+                    <constraint firstItem="iZe-h1-8US" firstAttribute="leading" secondItem="r4O-uR-J0e" secondAttribute="leading" id="HUw-VK-jL7"/>
+                    <constraint firstAttribute="trailing" secondItem="r4O-uR-J0e" secondAttribute="trailing" constant="33" id="WRm-oQ-Rqe"/>
+                    <constraint firstAttribute="bottom" secondItem="iZe-h1-8US" secondAttribute="bottom" id="mKJ-CX-eOW"/>
+                    <constraint firstItem="r4O-uR-J0e" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="33" id="wnH-i4-1LE"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="detailLab" destination="J9C-88-GPa" id="9CE-52-NoF"/>
+                <outlet property="timeLab" destination="r4O-uR-J0e" id="Wd8-Av-qeA"/>
+                <outlet property="titleLab" destination="Hun-S8-LkE" id="19W-r2-nzB"/>
+            </connections>
+            <point key="canvasLocation" x="-762.31884057971024" y="166.40625"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="DingDangViewViewController">
+            <connections>
+                <outlet property="bgView" destination="Cau-YI-Cdw" id="bjh-9D-M9M"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="home_1" translatesAutoresizingMaskIntoConstraints="NO" id="aam-wM-pG2">
+                    <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                </imageView>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Cau-YI-Cdw">
+                    <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sOE-ES-PxX">
+                            <rect key="frame" x="388" y="54" width="27" height="25"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="25" id="3TX-sj-g2g"/>
+                                <constraint firstAttribute="width" constant="27" id="X1Q-XX-Ble"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="home_2"/>
+                            <connections>
+                                <action selector="bangdanBtnClck:" destination="-1" eventType="touchUpInside" id="y2u-JM-Typ"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2Xb-oF-lle">
+                            <rect key="frame" x="264" y="52.666666666666657" width="119" height="28"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="home_4"/>
+                            <connections>
+                                <action selector="searchBtnClick:" destination="-1" eventType="touchUpInside" id="X1j-bT-ptg"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="2Xb-oF-lle" firstAttribute="centerY" secondItem="sOE-ES-PxX" secondAttribute="centerY" id="00P-xE-dyi"/>
+                        <constraint firstItem="sOE-ES-PxX" firstAttribute="leading" secondItem="2Xb-oF-lle" secondAttribute="trailing" constant="5" id="BHE-1S-3y4"/>
+                        <constraint firstItem="sOE-ES-PxX" firstAttribute="top" secondItem="Cau-YI-Cdw" secondAttribute="top" constant="54" id="ftG-sg-cjX"/>
+                        <constraint firstAttribute="trailing" secondItem="sOE-ES-PxX" secondAttribute="trailing" constant="25" id="pWf-K3-b3V"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="aam-wM-pG2" secondAttribute="bottom" id="PZ4-9c-sIB"/>
+                <constraint firstItem="Cau-YI-Cdw" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="RiQ-c2-AW1"/>
+                <constraint firstAttribute="bottom" secondItem="Cau-YI-Cdw" secondAttribute="bottom" id="Vfh-9d-5zG"/>
+                <constraint firstItem="aam-wM-pG2" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="WBu-th-x7i"/>
+                <constraint firstItem="aam-wM-pG2" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="Ymu-1g-rw6"/>
+                <constraint firstItem="Cau-YI-Cdw" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="ZrS-7R-aMQ"/>
+                <constraint firstItem="aam-wM-pG2" firstAttribute="trailing" secondItem="Q5M-cg-NOt" secondAttribute="trailing" id="mTM-0X-E4E"/>
+                <constraint firstItem="Cau-YI-Cdw" firstAttribute="trailing" secondItem="Q5M-cg-NOt" secondAttribute="trailing" id="pWc-1q-Pjd"/>
+            </constraints>
+            <point key="canvasLocation" x="49.090909090909093" y="40.794979079497907"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="home_1" width="375" height="812"/>
+        <image name="home_2" width="27" height="25"/>
+        <image name="home_4" width="119" height="28"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
