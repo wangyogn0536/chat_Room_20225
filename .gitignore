@@ -19,3 +19,21 @@ Carthage/Build/
 
 # Git LFS tmp files
 *.framework
+Pods/
+*.xcworkspace
+xcuserdata/
+# Pods
+Pods/
+
+# Xcode
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+
+# DerivedData
+DerivedData/
+build/
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
